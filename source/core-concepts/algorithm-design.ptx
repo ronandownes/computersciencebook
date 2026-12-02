@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-algorithm-design">
+  <title>Choose and improve an algorithm</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Compare a complete search with a useful shortcut.</p></li><li><p>Implement binary search and insertion sort.</p></li><li><p>Combine gates and justify an efficiency claim.</p></li></ul></objectives>
+  <introduction><p>Computers can repeat instructions quickly. They still need a sensible method. Purposeful learning asks whether the method scales as the task grows. This chapter develops <xref ref="lo-cs-current-1-2" text="custom">1.2</xref>, <xref ref="lo-cs-current-1-10" text="custom">1.10</xref>, <xref ref="lo-cs-current-2-8" text="custom">2.8</xref>, <xref ref="lo-cs-current-2-10" text="custom">2.10</xref> and <xref ref="lo-cs-current-2-12" text="custom">2.12</xref>.</p></introduction>
+  <section xml:id="cs-heuristics"><title>A useful shortcut can miss the best answer</title>
+    <p>A <term>heuristic</term> is a practical rule that seeks a useful answer without guaranteeing the best answer in every case. It can help when complete search is too costly or when a quick acceptable answer matters more than a proven optimum.</p>
+    <example xml:id="cs-heuristic-worked"><title>Worked example: making change</title><statement><p>A fictional currency has coins worth 1, 3 and 4 units. A shortcut always takes the largest coin that fits. Use it to make 6 units.</p></statement><solution><p>The shortcut chooses 4, then 1, then 1: three coins. The alternative 3 + 3 uses two coins. The shortcut finds a valid total but misses the fewest-coin solution.</p></solution></example>
+    <exercise xml:id="cs-heuristic-supported"><title>Check another value</title><statement><p>Apply the same shortcut to 8 units. Does it give a best answer here? Does that result repair its failure for 6?</p></statement><solution><p>It chooses 4 + 4, which is optimal because one coin cannot make 8. Success on 8 does not change the counterexample at 6.</p></solution></exercise>
+    <p>Computing power allows us to examine many possibilities, process large datasets and repeat simulations. However, the number of possible solutions can grow much faster than the input size. More hardware does not remove every limit.</p>
+    <exercise xml:id="cs-heuristic-independent"><title>Choose a method</title><statement><p>A delivery system must quickly suggest a route through many stops. Give one reason to try a heuristic and one reason to compare it with a known solution on small test cases.</p></statement><solution><p>Complete search may take too long. Small cases allow us to compare the heuristic's route length with a known best route. That gives evidence about quality, although it does not prove optimality on larger cases.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-search-sort-code"><title>Turn the traced methods into code</title>
+    <p>Binary search keeps two boundaries. The target, if present, must lie between them. The list must already be sorted in nondecreasing order.</p>
+    <program language="python" interactive="no"><code>
+def binary_search(values, target):
+    low, high = 0, len(values) - 1
+    while low &lt;= high:
+        mid = (low + high) // 2
+        if values[mid] == target:
+            return mid
+        if values[mid] &lt; target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return -1
+</code></program>
+    <p>The updates exclude the middle item after checking it. Using <c>low = mid</c> can fail to shrink the range. That mistake can cause a loop that never ends.</p>
+    <program language="python" interactive="no"><code>
+def insertion_sort(values):
+    result = list(values)
+    for i in range(1, len(result)):
+        value = result[i]
+        j = i - 1
+        while j &gt;= 0 and result[j] &gt; value:
+            result[j + 1] = result[j]
+            j -= 1
+        result[j + 1] = value
+    return result
+</code></program>
+    <p>This sort returns a new list. It keeps the original unchanged. The loop shifts larger items and leaves a gap for the current value.</p>
+    <exercise xml:id="cs-algorithms-test"><title>Design tests</title><statement><p>Test both functions with an empty list, one item and repeated values. For searching, test an absent value and values at both ends. Write the expected result before each run.</p></statement><solution><p>Sorting an empty list gives an empty list. Searching an empty list gives −1. Sorting <c>[4, 1, 4]</c> gives <c>[1, 4, 4]</c>. Binary search may return either matching position for a duplicate unless a first-match rule is added. A test must match the agreed contract.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-gates-efficiency"><title>Combine simple rules</title>
+    <p>XOR means exactly one input is true. It differs from OR when both inputs are true. A half-adder uses XOR for its sum bit and AND for its carry bit.</p>
+    <table><title>A one-bit addition circuit</title><tabular><row header="yes"><cell>A</cell><cell>B</cell><cell>Sum: XOR</cell><cell>Carry: AND</cell></row><row><cell>0</cell><cell>0</cell><cell>0</cell><cell>0</cell></row><row><cell>0</cell><cell>1</cell><cell>1</cell><cell>0</cell></row><row><cell>1</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell>1</cell><cell>1</cell><cell>0</cell><cell>1</cell></row></tabular></table>
+    <p>When both inputs are 1, the result is binary 10. The carry represents the next place value. A full adder also accepts an incoming carry. Joining full adders allows addition of several bits.</p>
+    <exercise xml:id="cs-gates-independent"><title>Explain the representation</title><statement><p>Why is the last row's result 10 in binary rather than 2? Then compare the worst-case search work for 1,024 sorted items using linear and binary search.</p></statement><solution><p>Binary uses only the digits 0 and 1; decimal 2 is binary 10. Linear search may examine all 1,024 items. Binary search examines at most 11 middle items with this implementation. The exact count depends on size and target; logarithmic growth describes the pattern.</p></solution></exercise>
+    <p>Time complexity describes growth in work. Space complexity describes growth in memory use. Our insertion sort copies the input list, using space proportional to its length. A claim that insertion sort uses constant extra memory would apply to a different, in-place version.</p>
+  </section>
+</chapter>

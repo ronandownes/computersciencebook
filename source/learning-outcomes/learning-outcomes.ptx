@@ -1,0 +1,416 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<part xml:id="learning-outcomes">
+  <title>Learning outcomes: examinations through June 2028</title>
+  <chapter xml:id="cs-current-outcomes-strand-1">
+    <title>Practices and principles</title>
+    <introduction>
+      <p>Every official outcome is included below, with its source and a separate student-friendly explanation. Titles, explanations, teaching links and progress labels are editorial additions. An introductory lesson does not establish mastery of an entire outcome.</p>
+    <p>Codes are meaningful within this specification version. They must not be treated as interchangeable with the other edition. The full wording spans Ordinary and Higher Level; the source PDF uses bold type for Higher-only material, including phrases inside shared outcomes. These plain-text entries do not assign a level; use the linked original PDF for the precise level requirements.</p>
+    <p>Learning outcome wording: National Council for Curriculum and Assessment (NCCA), Leaving Certificate Computer Science specification, reproduced under CC BY 4.0. Titles and student-friendly statements are original adaptations; NCCA has not endorsed this course.</p>
+    <p>Reuse policy: <url href="https://ncca.ie/en/open-data-and-the-re-use-of-public-sector-information/" visual="">NCCA open data and reuse</url>. Licence: <url href="https://creativecommons.org/licenses/by/4.0/" visual="">CC BY 4.0</url>. Source checked 2 December 2026.</p>
+  <p>23 official outcomes. Use the links to move between requirements and teaching.</p>
+    </introduction>
+    <section xml:id="cs-current-outcomes-1-1">
+      <title>Computational thinking</title>
+      <assemblage xml:id="lo-cs-current-1-1">
+        <title>1.1 · A problem-solving process</title>
+        <p><em>Official learning outcome.</em> describe a systematic process for solving problems and making decisions</p>
+        <p><em>In student language.</em> I can explain a repeatable way to understand a problem, plan, test and improve a solution.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-problem-solving" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-2">
+        <title>1.2 · Why use a computer?</title>
+        <p><em>Official learning outcome.</em> explain how the power of computing enables different solutions to difficult problems</p>
+        <p><em>In student language.</em> I can explain how speed, automation and data processing help solve difficult problems.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithm-design" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-3">
+        <title>1.3 · Decomposition and iteration</title>
+        <p><em>Official learning outcome.</em> solve problems by deconstructing them into smaller units using a systematic approach in an iterative fashion</p>
+        <p><em>In student language.</em> I can break a problem into manageable parts and improve my solution through repeated testing.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-problem-solving" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-4">
+        <title>1.4 · Logical reasoning</title>
+        <p><em>Official learning outcome.</em> solve problems using skills of logic</p>
+        <p><em>In student language.</em> I can use clear rules and logical reasoning to solve a problem.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-5">
+        <title>1.5 · Comparing solutions</title>
+        <p><em>Official learning outcome.</em> evaluate alternative solutions to computational problems</p>
+        <p><em>In student language.</em> I can compare different solutions and justify which best meets the requirements.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-6">
+        <title>1.6 · Tracing algorithms</title>
+        <p><em>Official learning outcome.</em> explain the operation of a variety of algorithms</p>
+        <p><em>In student language.</em> I can trace an algorithm and explain how its steps produce an answer.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-7">
+        <title>1.7 · Designing algorithms</title>
+        <p><em>Official learning outcome.</em> develop algorithms to implement chosen solutions</p>
+        <p><em>In student language.</em> I can write precise steps that carry out my chosen solution.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-8">
+        <title>1.8 · The value of automation</title>
+        <p><em>Official learning outcome.</em> evaluate the costs and benefits of the use of computing technology in automating processes</p>
+        <p><em>In student language.</em> I can judge the benefits and drawbacks of automating a task.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-design-society" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-9">
+        <title>1.9 · Models and simulations</title>
+        <p><em>Official learning outcome.</em> use modelling and simulation in relevant situations</p>
+        <p><em>In student language.</em> I can use a model or simulation to investigate a suitable problem.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modelling" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-10">
+        <title>1.10 · Heuristics</title>
+        <p><em>Official learning outcome.</em> discuss when heuristics should and could be used and explain the limitations of using heuristics</p>
+        <p><em>In student language.</em> I can explain when a useful rule of thumb is appropriate and why it may not give the best answer.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithm-design" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=20" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-1-2">
+      <title>Computers and society</title>
+      <assemblage xml:id="lo-cs-current-1-11">
+        <title>1.11 · Computing and ethics</title>
+        <p><em>Official learning outcome.</em> discuss the complex relationship between computing technologies and society including issues of ethics</p>
+        <p><em>In student language.</em> I can discuss how computing affects society and consider competing ethical concerns.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-design-society" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-12">
+        <title>1.12 · Social and cultural effects</title>
+        <p><em>Official learning outcome.</em> compare the positive and negative impacts of computing on culture and society</p>
+        <p><em>In student language.</em> I can compare benefits and harms of computing for people, communities and cultures.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-people-computing" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-13">
+        <title>1.13 · Computing past and future</title>
+        <p><em>Official learning outcome.</em> identify important computing developments that have taken place in the last 100 years and consider emerging trends that could shape future computing technologies</p>
+        <p><em>In student language.</em> I can connect important computing developments with present and possible future technologies.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-people-computing" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-14">
+        <title>1.14 · Choosing machine learning and AI</title>
+        <p><em>Official learning outcome.</em> explain when and what machine learning and AI algorithms might be used in certain contexts</p>
+        <p><em>In student language.</em> I can explain where machine learning or AI might be useful and choose an appropriate approach.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-people-computing" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-15">
+        <title>1.15 · Usability and universal design</title>
+        <p><em>Official learning outcome.</em> consider the quality of the user experience when interacting with computers and list the principles of universal design, including the role of a user interface and the factors that contribute to its usability</p>
+        <p><em>In student language.</em> I can judge usability and explain how universal design helps more people use a system.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-people-computing" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-16">
+        <title>1.16 · Comparing user interfaces</title>
+        <p><em>Official learning outcome.</em> compare two different user interfaces and identify different design decisions that shape the user experience</p>
+        <p><em>In student language.</em> I can compare two interfaces and explain the effects of their design choices.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-design-society" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-17">
+        <title>1.17 · Adaptive technology</title>
+        <p><em>Official learning outcome.</em> describe the role that adaptive technology can play in the lives of people with special needs</p>
+        <p><em>In student language.</em> I can explain how adaptive technology can support people with additional needs.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-people-computing" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-18">
+        <title>1.18 · Computing careers</title>
+        <p><em>Official learning outcome.</em> recognise the diverse roles and careers that use computing technologies</p>
+        <p><em>In student language.</em> I can identify a range of careers in which computing plays a useful role.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-people-computing" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-1-3">
+      <title>Designing and developing</title>
+      <assemblage xml:id="lo-cs-current-1-19">
+        <title>1.19 · Design and development processes</title>
+        <p><em>Official learning outcome.</em> identify features of both staged and iterative design and development processes</p>
+        <p><em>In student language.</em> I can distinguish staged development from repeated cycles of design, testing and improvement.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-20">
+        <title>1.20 · Working in a team</title>
+        <p><em>Official learning outcome.</em> collaborate and assign roles and responsibilities within a team to tackle a computing task</p>
+        <p><em>In student language.</em> I can contribute to a computing team with clear roles and responsibilities.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-21">
+        <title>1.21 · Stakeholder perspectives</title>
+        <p><em>Official learning outcome.</em> identify alternative perspectives, considering different disciplines, stakeholders and end users</p>
+        <p><em>In student language.</em> I can consider a problem from the perspectives of different users and stakeholders.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-design-society" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-22">
+        <title>1.22 · Read, write, test and modify</title>
+        <p><em>Official learning outcome.</em> read, write, test, and modify computer programs</p>
+        <p><em>In student language.</em> I can understand, create, test and improve a computer program.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-problem-solving" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-1-23">
+        <title>1.23 · Communicating development</title>
+        <p><em>Official learning outcome.</em> reflect and communicate on the design and development process</p>
+        <p><em>In student language.</em> I can explain my design decisions and reflect on what I would improve.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=21" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+    </section>
+  </chapter>
+  <chapter xml:id="cs-current-outcomes-strand-2">
+    <title>Core concepts</title>
+    <introduction>
+      <p>22 official outcomes. Use the links to move between requirements and teaching.</p>
+    </introduction>
+    <section xml:id="cs-current-outcomes-2-1">
+      <title>Abstraction</title>
+      <assemblage xml:id="lo-cs-current-2-1">
+        <title>2.1 · Abstraction and systems</title>
+        <p><em>Official learning outcome.</em> use abstraction to describe systems and to explain the relationship between wholes and parts</p>
+        <p><em>In student language.</em> I can describe a system through its essential features and explain how its parts work together.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modular-programming" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-2">
+        <title>2.2 · Patterns and common features</title>
+        <p><em>Official learning outcome.</em> use a range of methods for identifying patterns and abstract common features</p>
+        <p><em>In student language.</em> I can recognise patterns and extract the features shared by different situations.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modular-programming" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-3">
+        <title>2.3 · Modular design</title>
+        <p><em>Official learning outcome.</em> implement modular design to develop hardware or software modules that perform a specific function</p>
+        <p><em>In student language.</em> I can build a hardware or software module that performs a clearly defined job.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modular-programming" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-4">
+        <title>2.4 · Abstract models</title>
+        <p><em>Official learning outcome.</em> illustrate examples of abstract models</p>
+        <p><em>In student language.</em> I can show how a simplified model represents the important features of a system.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modelling" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-2-2">
+      <title>Algorithms</title>
+      <assemblage xml:id="lo-cs-current-2-5">
+        <title>2.5 · Pseudocode</title>
+        <p><em>Official learning outcome.</em> use pseudo code to outline the functionality of an algorithm</p>
+        <p><em>In student language.</em> I can express an algorithm clearly in pseudocode before programming it.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-6">
+        <title>2.6 · Programming building blocks</title>
+        <p><em>Official learning outcome.</em> construct algorithms using appropriate sequences, selections/conditionals, loops and operators to solve a range of problems, to fulfil a specific requirement</p>
+        <p><em>In student language.</em> I can combine sequence, decisions, loops and operators to meet a requirement.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-core-concepts" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-7">
+        <title>2.7 · Implementing an algorithm</title>
+        <p><em>Official learning outcome.</em> implement algorithms using a programming language to solve a range of problems</p>
+        <p><em>In student language.</em> I can turn a planned algorithm into a working program.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-core-concepts" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-8">
+        <title>2.8 · Searching and sorting</title>
+        <p><em>Official learning outcome.</em> apply basic search and sorting algorithms and describe the limitations and advantages of each algorithm</p>
+        <p><em>In student language.</em> I can use searching and sorting methods and explain when each is useful.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithm-design" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-9">
+        <title>2.9 · Functions, recursion and modules</title>
+        <p><em>Official learning outcome.</em> assemble existing algorithms or create new ones that use functions (including recursive), procedures, and modules</p>
+        <p><em>In student language.</em> I can organise and combine algorithms using functions, procedures, modules and, where required, recursion.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modular-programming" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-10">
+        <title>2.10 · Algorithmic efficiency</title>
+        <p><em>Official learning outcome.</em> explain the common measures of algorithmic efficiency using any algorithms studied</p>
+        <p><em>In student language.</em> I can compare the resources an algorithm needs as the input size changes.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithm-design" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-2-3">
+      <title>Computer systems</title>
+      <assemblage xml:id="lo-cs-current-2-11">
+        <title>2.11 · Inside a computer</title>
+        <p><em>Official learning outcome.</em> describe the different components within a computer and the function of those components</p>
+        <p><em>In student language.</em> I can identify a computer's main components and explain their jobs.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-systems-data" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-12">
+        <title>2.12 · Logic gates</title>
+        <p><em>Official learning outcome.</em> describe the different types of logic gates and explain how they can be arranged into larger units to perform more complex tasks</p>
+        <p><em>In student language.</em> I can explain logic gates and how combinations of gates carry out more complex tasks.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-algorithm-design" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-13">
+        <title>2.13 · Binary, hexadecimal and decimal</title>
+        <p><em>Official learning outcome.</em> describe the rationale for using the binary number system in digital computing and how to convert between binary, hexadecimal and decimal</p>
+        <p><em>In student language.</em> I can explain why computers use binary and convert numbers between binary, hexadecimal and decimal.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-systems-data" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-14">
+        <title>2.14 · Digital and analogue input</title>
+        <p><em>Official learning outcome.</em> describe the difference between digital and analogue input</p>
+        <p><em>In student language.</em> I can distinguish a digital input from an analogue input.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-hardware-investigation" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-15">
+        <title>2.15 · The web and the internet</title>
+        <p><em>Official learning outcome.</em> explain what is meant by the World Wide Web (WWW) and the Internet, including the client server model, hardware components and communication protocols</p>
+        <p><em>In student language.</em> I can explain how the web uses the internet and how clients, servers, hardware and protocols connect.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-systems-data" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=22" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-2-4">
+      <title>Data</title>
+      <assemblage xml:id="lo-cs-current-2-16">
+        <title>2.16 · Choosing data types</title>
+        <p><em>Official learning outcome.</em> use data types that are common to procedural high-level languages</p>
+        <p><em>In student language.</em> I can choose suitable data types for the information in my program.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modular-programming" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-17">
+        <title>2.17 · Character encoding</title>
+        <p><em>Official learning outcome.</em> use ASCII and Unicode character sets to encode/decode a message and consider the importance of having such standards</p>
+        <p><em>In student language.</em> I can encode and decode text and explain why shared character standards matter.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-systems-data" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-18">
+        <title>2.18 · Collecting and storing data</title>
+        <p><em>Official learning outcome.</em> collect, store and sort both continuous and discrete data</p>
+        <p><em>In student language.</em> I can collect, organise and sort discrete and continuous data.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-data-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-2-5">
+      <title>Evaluation and testing</title>
+      <assemblage xml:id="lo-cs-current-2-19">
+        <title>2.19 · Testing outcomes</title>
+        <p><em>Official learning outcome.</em> test solutions and decisions to determine their short-term and long-term outcomes</p>
+        <p><em>In student language.</em> I can test the immediate and longer-term effects of a solution or decision.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-20">
+        <title>2.20 · Debugging</title>
+        <p><em>Official learning outcome.</em> identify and fix/debug warnings and errors in computer code and modify as required</p>
+        <p><em>In student language.</em> I can locate an error, explain its cause and change the code to fix it.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-21">
+        <title>2.21 · Evaluating code</title>
+        <p><em>Official learning outcome.</em> critically reflect on and identify limitations in completed code and suggest possible improvements</p>
+        <p><em>In student language.</em> I can identify limitations in a completed program and propose useful improvements.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-2-22">
+        <title>2.22 · Stages of testing</title>
+        <p><em>Official learning outcome.</em> explain the different stages in software testing</p>
+        <p><em>In student language.</em> I can explain how different stages of software testing check a system.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-testing-projects" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=23" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+    </section>
+  </chapter>
+  <chapter xml:id="cs-current-outcomes-strand-3">
+    <title>Computer science in practice</title>
+    <introduction>
+      <p>14 official outcomes. Use the links to move between requirements and teaching.</p>
+    </introduction>
+    <section xml:id="cs-current-outcomes-3-1">
+      <title>Applied learning task 1: Interactive information systems</title>
+      <assemblage xml:id="lo-cs-current-3-1">
+        <title>3.1 · User requirements</title>
+        <p><em>Official learning outcome.</em> understand and list user needs/requirements before defining a solution</p>
+        <p><em>In student language.</em> I can identify what users need before designing an information system.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-working-website" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-2">
+        <title>3.2 · A relational database</title>
+        <p><em>Official learning outcome.</em> create a basic relational database to store and retrieve a variety of forms of data types</p>
+        <p><em>In student language.</em> I can create a basic relational database and store and retrieve different types of data.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-working-website" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-3">
+        <title>3.3 · An interactive information website</title>
+        <p><em>Official learning outcome.</em> use appropriate programming languages to develop an interactive website that can display information from a database that meets a set of users' needs</p>
+        <p><em>In student language.</em> I can build an interactive website that displays database information to meet user needs.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-working-website" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-3-2">
+      <title>Applied learning task 2: Analytics</title>
+      <assemblage xml:id="lo-cs-current-3-4">
+        <title>3.4 · Statistical algorithms</title>
+        <p><em>Official learning outcome.</em> develop algorithms that can find the frequency, mean, median and mode of a data set</p>
+        <p><em>In student language.</em> I can program algorithms for frequencies, mean, median and mode.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-data-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-5">
+        <title>3.5 · Preparing data</title>
+        <p><em>Official learning outcome.</em> structure and transform raw data to prepare it for analysis</p>
+        <p><em>In student language.</em> I can organise and transform raw data so it is ready to analyse.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-data-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-6">
+        <title>3.6 · Communicating with graphs</title>
+        <p><em>Official learning outcome.</em> represent data to effectively communicate in a graphical form</p>
+        <p><em>In student language.</em> I can choose and create a graph that communicates the data clearly.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-data-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-7">
+        <title>3.7 · Using data to decide</title>
+        <p><em>Official learning outcome.</em> use algorithms to analyse and interpret data in a way that informs decision-making</p>
+        <p><em>In student language.</em> I can analyse data with algorithms and explain what the results suggest for a decision.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-data-algorithms" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=24" visual="">NCCA specification, p. 22</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-3-3">
+      <title>Applied learning task 3: Modelling and simulation</title>
+      <assemblage xml:id="lo-cs-current-3-8">
+        <title>3.8 · Testing scenarios</title>
+        <p><em>Official learning outcome.</em> develop a model that will allow different scenarios to be tested</p>
+        <p><em>In student language.</em> I can create a model and vary its inputs to investigate different scenarios.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modelling" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-9">
+        <title>3.9 · Interpreting simulation results</title>
+        <p><em>Official learning outcome.</em> analyse and interpret the outcome of simulations both before and after modifications have been made</p>
+        <p><em>In student language.</em> I can compare simulation results before and after a change and explain the differences.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-modelling" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-10">
+        <title>3.10 · Agent-based models</title>
+        <p><em>Official learning outcome.</em> explain the benefits of using agent-based modelling and how it can be used to demonstrate emergent behaviours</p>
+        <p><em>In student language.</em> I can explain how simple individual rules can create complex group behaviour in an agent-based model.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-agent-models" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-current-outcomes-3-4">
+      <title>Applied learning task 4: Embedded systems</title>
+      <assemblage xml:id="lo-cs-current-3-11">
+        <title>3.11 · Digital inputs and outputs</title>
+        <p><em>Official learning outcome.</em> use and control digital inputs and outputs within an embedded system</p>
+        <p><em>In student language.</em> I can use a digital input to control a digital output in an embedded system.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-hardware-investigation" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-12">
+        <title>3.12 · Measuring analogue input</title>
+        <p><em>Official learning outcome.</em> measure and store data returned from an analogue input</p>
+        <p><em>In student language.</em> I can measure an analogue input and store its readings.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-hardware-investigation" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-13">
+        <title>3.13 · Combining digital and analogue inputs</title>
+        <p><em>Official learning outcome.</em> develop a program that utilises digital and analogue inputs</p>
+        <p><em>In student language.</em> I can write a program that uses both digital and analogue input data.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-hardware-investigation" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-current-3-14">
+        <title>3.14 · Automated embedded applications</title>
+        <p><em>Official learning outcome.</em> design automated applications using embedded systems</p>
+        <p><em>In student language.</em> I can design an embedded system that responds automatically to its environment.</p>
+        <p>Progress: teaching and practice provided. <xref ref="cs-hardware-investigation" text="custom">Open the lesson and activities</xref>. Use the tasks and feedback to check understanding.</p><p>Source: <url href="https://www.curriculumonline.ie/getmedia/cff6eb86-9ff8-4e68-abf9-e42ca637492d/LC-Computer-Science-specification-updated.pdf#page=25" visual="">NCCA specification, p. 23</url></p>
+      </assemblage>
+    </section>
+  </chapter>
+</part>

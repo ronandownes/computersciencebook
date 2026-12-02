@@ -1,0 +1,470 @@
+[
+  {
+    "code": "1.1",
+    "xml_id": "lo-cs-2027-1-1",
+    "strand": "Practices and principles",
+    "title": "Computational thinking",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.2",
+    "xml_id": "lo-cs-2027-1-2",
+    "strand": "Practices and principles",
+    "title": "Pseudocode and flowcharts",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.3",
+    "xml_id": "lo-cs-2027-1-3",
+    "strand": "Practices and principles",
+    "title": "Creating and combining algorithms",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.4",
+    "xml_id": "lo-cs-2027-1-4",
+    "strand": "Practices and principles",
+    "title": "Computing power",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.5",
+    "xml_id": "lo-cs-2027-1-5",
+    "strand": "Practices and principles",
+    "title": "Evaluating computational solutions",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.6",
+    "xml_id": "lo-cs-2027-1-6",
+    "strand": "Practices and principles",
+    "title": "Heuristics",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.7",
+    "xml_id": "lo-cs-2027-1-7",
+    "strand": "Practices and principles",
+    "title": "Computing and society",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.8",
+    "xml_id": "lo-cs-2027-1-8",
+    "strand": "Practices and principles",
+    "title": "Adaptive and assistive technology",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.9",
+    "xml_id": "lo-cs-2027-1-9",
+    "strand": "Practices and principles",
+    "title": "Benefits and challenges",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.10",
+    "xml_id": "lo-cs-2027-1-10",
+    "strand": "Practices and principles",
+    "title": "Roles, careers and organisations",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.11",
+    "xml_id": "lo-cs-2027-1-11",
+    "strand": "Practices and principles",
+    "title": "What enables AI?",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.12",
+    "xml_id": "lo-cs-2027-1-12",
+    "strand": "Practices and principles",
+    "title": "Uses of machine learning and AI",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.13",
+    "xml_id": "lo-cs-2027-1-13",
+    "strand": "Practices and principles",
+    "title": "Examples of AI systems",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.14",
+    "xml_id": "lo-cs-2027-1-14",
+    "strand": "Practices and principles",
+    "title": "Computing developments",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.15",
+    "xml_id": "lo-cs-2027-1-15",
+    "strand": "Practices and principles",
+    "title": "Staged and iterative development",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.16",
+    "xml_id": "lo-cs-2027-1-16",
+    "strand": "Practices and principles",
+    "title": "Team roles",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.17",
+    "xml_id": "lo-cs-2027-1-17",
+    "strand": "Practices and principles",
+    "title": "Modular design",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.18",
+    "xml_id": "lo-cs-2027-1-18",
+    "strand": "Practices and principles",
+    "title": "Systems and abstraction",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.19",
+    "xml_id": "lo-cs-2027-1-19",
+    "strand": "Practices and principles",
+    "title": "Stakeholders and users",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.20",
+    "xml_id": "lo-cs-2027-1-20",
+    "strand": "Practices and principles",
+    "title": "User experience",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.21",
+    "xml_id": "lo-cs-2027-1-21",
+    "strand": "Practices and principles",
+    "title": "Comparing interfaces",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "1.22",
+    "xml_id": "lo-cs-2027-1-22",
+    "strand": "Practices and principles",
+    "title": "Reflecting on development",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.1",
+    "xml_id": "lo-cs-2027-2-1",
+    "strand": "Core concepts",
+    "title": "Creating programs",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.2",
+    "xml_id": "lo-cs-2027-2-2",
+    "strand": "Core concepts",
+    "title": "Search and sorting",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.3",
+    "xml_id": "lo-cs-2027-2-3",
+    "strand": "Core concepts",
+    "title": "Functionality and efficiency",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.4",
+    "xml_id": "lo-cs-2027-2-4",
+    "strand": "Core concepts",
+    "title": "Computer layers and components",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.5",
+    "xml_id": "lo-cs-2027-2-5",
+    "strand": "Core concepts",
+    "title": "Digital and analogue inputs and outputs",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.6",
+    "xml_id": "lo-cs-2027-2-6",
+    "strand": "Core concepts",
+    "title": "Logic gates",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.7",
+    "xml_id": "lo-cs-2027-2-7",
+    "strand": "Core concepts",
+    "title": "Binary and hexadecimal operations",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.8",
+    "xml_id": "lo-cs-2027-2-8",
+    "strand": "Core concepts",
+    "title": "Web infrastructure",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.9",
+    "xml_id": "lo-cs-2027-2-9",
+    "strand": "Core concepts",
+    "title": "Data types",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.10",
+    "xml_id": "lo-cs-2027-2-10",
+    "strand": "Core concepts",
+    "title": "Character standards",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.11",
+    "xml_id": "lo-cs-2027-2-11",
+    "strand": "Core concepts",
+    "title": "Encryption and decryption",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.12",
+    "xml_id": "lo-cs-2027-2-12",
+    "strand": "Core concepts",
+    "title": "Flat file data processing",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.13",
+    "xml_id": "lo-cs-2027-2-13",
+    "strand": "Core concepts",
+    "title": "Data storage and management",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.14",
+    "xml_id": "lo-cs-2027-2-14",
+    "strand": "Core concepts",
+    "title": "Relational and non-relational databases",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.15",
+    "xml_id": "lo-cs-2027-2-15",
+    "strand": "Core concepts",
+    "title": "Models and simulations",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.16",
+    "xml_id": "lo-cs-2027-2-16",
+    "strand": "Core concepts",
+    "title": "Model quality",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.17",
+    "xml_id": "lo-cs-2027-2-17",
+    "strand": "Core concepts",
+    "title": "Decision-making algorithms",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.18",
+    "xml_id": "lo-cs-2027-2-18",
+    "strand": "Core concepts",
+    "title": "Data and model decisions",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.19",
+    "xml_id": "lo-cs-2027-2-19",
+    "strand": "Core concepts",
+    "title": "Debugging",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.20",
+    "xml_id": "lo-cs-2027-2-20",
+    "strand": "Core concepts",
+    "title": "Evaluating programs",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "2.21",
+    "xml_id": "lo-cs-2027-2-21",
+    "strand": "Core concepts",
+    "title": "Testing programs",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.1",
+    "xml_id": "lo-cs-2027-3-1",
+    "strand": "Computer science in practice",
+    "title": "User needs and requirements",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.2",
+    "xml_id": "lo-cs-2027-3-2",
+    "strand": "Computer science in practice",
+    "title": "Creating a user interface",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.3",
+    "xml_id": "lo-cs-2027-3-3",
+    "strand": "Computer science in practice",
+    "title": "An interactive website",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.4",
+    "xml_id": "lo-cs-2027-3-4",
+    "strand": "Computer science in practice",
+    "title": "Preparing and representing data",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.5",
+    "xml_id": "lo-cs-2027-3-5",
+    "strand": "Computer science in practice",
+    "title": "Predictive models and scenarios",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.6",
+    "xml_id": "lo-cs-2027-3-6",
+    "strand": "Computer science in practice",
+    "title": "Interpreting data and model outputs",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.7",
+    "xml_id": "lo-cs-2027-3-7",
+    "strand": "Computer science in practice",
+    "title": "Embedded inputs and outputs",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.8",
+    "xml_id": "lo-cs-2027-3-8",
+    "strand": "Computer science in practice",
+    "title": "Programming an embedded system",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  },
+  {
+    "code": "3.9",
+    "xml_id": "lo-cs-2027-3-9",
+    "strand": "Computer science in practice",
+    "title": "Embedded applications",
+    "status": "Transition reference",
+    "teaching_ref": "learning-outcomes",
+    "version": "cs-2027"
+  }
+]

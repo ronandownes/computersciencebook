@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-embedded">
+  <title>Embedded systems: sense, decide and act</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Identify inputs, processing and outputs in a control system.</p></li><li><p>Distinguish digital states from sampled analogue measurements.</p></li><li><p>Design and test a threshold rule before connecting hardware.</p></li></ul></objectives>
+  <introduction><p>How could a device remind a class that a room is getting warm? Purposeful learning connects a sensor reading with a useful action. This chapter introduces current outcomes <xref ref="lo-cs-current-2-14" text="custom">2.14</xref> and <xref ref="lo-cs-current-3-11" text="custom">3.11</xref><ndash/><xref ref="lo-cs-current-3-14" text="custom">3.14</xref>. A simulated rule is a first step; a complete embedded-system investigation also requires suitable hardware, measurements and evaluation.</p></introduction>
+  <section xml:id="cs-sensors"><title>State what the input means</title>
+    <p>An embedded system is a computer forming part of a larger device for a particular purpose. A button can supply a digital state such as pressed or released. Temperature is a continuously varying quantity, but a computer stores measurements with finite precision. An analogue-to-digital conversion samples a signal and represents it numerically. A displayed reading is a measurement with limits, not the physical quantity itself.</p>
+    <p>A controller might read a temperature sensor and an enable button, compare the reading with a threshold and turn on an indicator. Label the unit and document how often readings are taken. Decide what should happen when a reading is missing or outside the device's expected range.</p>
+    <example xml:id="cs-control-worked"><title>Worked example: combine two inputs</title><statement><p>The indicator should light when enabled and the temperature is at least 24<degree/>C. Write the decision function.</p></statement><solution><program language="python" interactive="no"><code>
+def indicator_on(enabled, temperature_c):
+    return enabled and temperature_c &gt;= 24
+</code></program><p>When enabled, readings 23.9, 24.0 and 24.1 give false, true and true. When disabled, all three give false. The boundary test checks the meaning of <q>at least</q>.</p></solution></example>
+    <exercise xml:id="cs-control-supported"><title>With support</title><statement><p>Predict the output for enabled = true with a reading of 23.5, then enabled = false with a reading of 30. Explain why testing only 30 with enabled = true is inadequate.</p></statement><solution><p>Both requested outputs are false. A single high-temperature enabled case does not test the disabled branch or the threshold boundary.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-control-improvement"><title>A reading near the threshold can flicker</title>
+    <p>Suppose readings alternate between 23.9 and 24.1. The simple rule changes the indicator repeatedly. A two-threshold rule can turn it on at 24 and turn it off only below 23. This behaviour, called hysteresis, uses the previous state. The interval between thresholds reduces rapid switching around one boundary.</p>
+    <exercise xml:id="cs-embedded-independent"><title>Try independently</title><statement><p>Start with the indicator off. Apply the two-threshold rule to readings 23.8, 24.2, 23.7, 23.1 and 22.9. Record the state after each reading. Suggest two other tests before connecting an output device.</p></statement><solution><p>The states are off, on, on, on, off. Additional tests could check disabling the system and handling a missing reading. Define the expected behaviour before testing. Hardware must be appropriate for the classroom activity and follow the device's instructions.</p></solution></exercise>
+    <p><em>Investigation record.</em> Keep the purpose, input/output diagram, threshold choices, code, sample data, tests and a reasoned improvement. Compare actual readings with a suitable reference and discuss sampling, noise and resolution. A simulation proves neither that the sensor measures accurately nor that the hardware behaves safely.</p>
+  </section>
+<section xml:id="cs-hardware-investigation"><title>Connect the rule to a micro:bit</title>
+<p>This activity uses a micro:bit and a suitable low-voltage analogue sensor connected to pin 0. Follow the device and sensor instructions. Ask the teacher to check the connections before powering the circuit.</p>
+<p>Button A supplies a digital input. Pin 0 supplies a sampled analogue reading. The central LED is the output. The reading is an integer code from 0 to 1023. It is not automatically a temperature, light level or other physical unit.</p>
+<program language="python" interactive="no"><code>
+from microbit import button_a, display, pin0, sleep
+
+readings = []
+while True:
+    reading = pin0.read_analog()
+    readings.append(reading)
+    if len(readings) &gt; 60:
+        readings.pop(0)
+    enabled = button_a.is_pressed()
+    brightness = 9 if enabled and reading &gt;= 600 else 0
+    display.set_pixel(2, 2, brightness)
+    sleep(1000)
+</code></program>
+<p>Use the micro:bit Python editor for this program. Desktop Python does not provide the <c>microbit</c> module. The code stores the latest 60 readings in memory. Powering off loses that list; persistent logging would be a separate feature.</p>
+<example xml:id="cs-hardware-worked"><title>Worked example: trace three inputs</title><statement><p>The sensor gives 590, 610 and 605 while Button A is held. Predict the LED state.</p></statement><solution><p>The states are off, on and on. Releasing Button A turns it off regardless of the reading. After 61 readings, the first is removed so the list still contains 60 values.</p></solution></example>
+<exercise xml:id="cs-hardware-supported"><title>Test one rule at a time</title><statement><p>Test readings below and above the threshold while the button is released. Then repeat while it is pressed. Record expected and observed LED states.</p></statement><solution><p>Released: off in both cases. Pressed: off below 600 and on at or above 600. A mismatch could involve code, wiring or the sensor. Isolate these causes rather than changing everything together.</p></solution></exercise>
+<exercise xml:id="cs-hardware-independent"><title>Design an automated application</title><statement><p>Adapt the idea to a light-level reminder or another approved sensor activity. Define the desired behaviour. Collect sample readings. Choose and justify a threshold. Test a boundary and a disabled state. Explain one measurement limitation.</p></statement><solution><p>A good solution links an observable need to a calibrated or clearly described reading. It identifies digital and analogue inputs, an output and tests. The sensor's orientation, noise and resolution can affect results. Do not label an uncalibrated code with a physical unit.</p></solution></exercise>
+<p>Device reference: <url href="https://microbit-micropython.readthedocs.io/en/v2-docs/pin.html" visual="">micro:bit MicroPython pin documentation</url>. The classroom investigation still needs real hardware observations; software checks alone cannot verify the sensor.</p>
+</section></chapter>

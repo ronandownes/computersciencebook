@@ -1,0 +1,424 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<part xml:id="learning-outcomes-2027">
+  <title>Learning outcomes: September 2027 specification</title>
+  <chapter xml:id="cs-2027-outcomes-strand-1">
+    <title>Practices and principles</title>
+    <introduction>
+      <p>Every official outcome is included below, with its source and a separate student-friendly explanation. Titles, explanations, teaching links and progress labels are editorial additions. An introductory lesson does not establish mastery of an entire outcome.</p>
+    <p>Codes are meaningful within this specification version. They must not be treated as interchangeable with the other edition. The full wording spans Ordinary and Higher Level; the source PDF uses bold type for Higher-only material, including phrases inside shared outcomes. These plain-text entries do not assign a level; use the linked original PDF for the precise level requirements.</p>
+    <p>Transition reference only. These 52 outcomes have been recorded separately for students starting in September 2027. Lessons in the first part of this book are mapped to the current specification; a verified lesson-by-lesson mapping to this new edition is still planned.</p>
+    <p>Learning outcome wording: National Council for Curriculum and Assessment (NCCA), Leaving Certificate Computer Science specification, reproduced under CC BY 4.0. Titles and student-friendly statements are original adaptations; NCCA has not endorsed this course.</p>
+    <p>Reuse policy: <url href="https://ncca.ie/en/open-data-and-the-re-use-of-public-sector-information/" visual="">NCCA open data and reuse</url>. Licence: <url href="https://creativecommons.org/licenses/by/4.0/" visual="">CC BY 4.0</url>. Source checked 2 December 2026.</p>
+  <p>22 official outcomes. Use the links to move between requirements and teaching.</p>
+    </introduction>
+    <section xml:id="cs-2027-outcomes-1-1">
+      <title>Computational thinking</title>
+      <assemblage xml:id="lo-cs-2027-1-1">
+        <title>1.1 · Computational thinking</title>
+        <p><em>Official learning outcome.</em> solve problems using computational thinking techniques</p>
+        <p><em>In student language.</em> I can use abstraction, decomposition, patterns, logic and algorithms to solve a problem.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=16" visual="">NCCA specification, p. 15</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-2">
+        <title>1.2 · Pseudocode and flowcharts</title>
+        <p><em>Official learning outcome.</em> outline the functionality of an algorithm through pseudocode and flowcharts</p>
+        <p><em>In student language.</em> I can explain an algorithm using pseudocode and a flowchart.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=16" visual="">NCCA specification, p. 15</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-3">
+        <title>1.3 · Creating and combining algorithms</title>
+        <p><em>Official learning outcome.</em> synthesise existing algorithms and create new ones to solve a range of problems and to fulfil specific requirements</p>
+        <p><em>In student language.</em> I can create or combine algorithms to meet a clearly defined need.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=16" visual="">NCCA specification, p. 15</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-4">
+        <title>1.4 · Computing power</title>
+        <p><em>Official learning outcome.</em> explain how the power of computing enables different solutions to difficult problems</p>
+        <p><em>In student language.</em> I can explain how computers make new solutions possible.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=16" visual="">NCCA specification, p. 15</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-5">
+        <title>1.5 · Evaluating computational solutions</title>
+        <p><em>Official learning outcome.</em> evaluate alternative computational solutions to problems</p>
+        <p><em>In student language.</em> I can compare alternative solutions and justify my choice.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=16" visual="">NCCA specification, p. 15</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-6">
+        <title>1.6 · Heuristics</title>
+        <p><em>Official learning outcome.</em> discuss when heuristics should and could be used, and outline limitations</p>
+        <p><em>In student language.</em> I can explain when a rule of thumb is useful and identify its limits.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=16" visual="">NCCA specification, p. 15</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-1-2">
+      <title>Computers and society</title>
+      <assemblage xml:id="lo-cs-2027-1-7">
+        <title>1.7 · Computing and society</title>
+        <p><em>Official learning outcome.</em> discuss the relationships between computing technologies and society</p>
+        <p><em>In student language.</em> I can discuss how computing and society influence one another.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-8">
+        <title>1.8 · Adaptive and assistive technology</title>
+        <p><em>Official learning outcome.</em> describe the role that adaptive and assistive technology can play in the lives of people with additional needs</p>
+        <p><em>In student language.</em> I can explain how adaptive and assistive technologies support people.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-9">
+        <title>1.9 · Benefits and challenges</title>
+        <p><em>Official learning outcome.</em> evaluate the benefits and challenges of the use of computing technology</p>
+        <p><em>In student language.</em> I can weigh the benefits and challenges of a computing technology.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-10">
+        <title>1.10 · Roles, careers and organisations</title>
+        <p><em>Official learning outcome.</em> recognise the diverse roles, careers and organisations that use computing technologies</p>
+        <p><em>In student language.</em> I can identify computing applications across a range of jobs and organisations.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-11">
+        <title>1.11 · What enables AI?</title>
+        <p><em>Official learning outcome.</em> explain factors empowering AI systems</p>
+        <p><em>In student language.</em> I can explain the roles of data, computing power, algorithms and models in AI systems.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-12">
+        <title>1.12 · Uses of machine learning and AI</title>
+        <p><em>Official learning outcome.</em> discuss how machine learning (ML) algorithms and AI systems are used, and could be used, by societies</p>
+        <p><em>In student language.</em> I can discuss existing and possible uses of machine learning and AI in society.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-13">
+        <title>1.13 · Examples of AI systems</title>
+        <p><em>Official learning outcome.</em> illustrate and describe a variety of AI systems</p>
+        <p><em>In student language.</em> I can describe examples of AI systems and illustrate what they do.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-14">
+        <title>1.14 · Computing developments</title>
+        <p><em>Official learning outcome.</em> outline the importance of developments that have shaped modern computing and consider current and emerging trends</p>
+        <p><em>In student language.</em> I can explain important computing developments and consider emerging directions.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-1-3">
+      <title>Designing and developing</title>
+      <assemblage xml:id="lo-cs-2027-1-15">
+        <title>1.15 · Staged and iterative development</title>
+        <p><em>Official learning outcome.</em> identify features of both staged and iterative design and development processes</p>
+        <p><em>In student language.</em> I can compare staged development and repeated design cycles.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-16">
+        <title>1.16 · Team roles</title>
+        <p><em>Official learning outcome.</em> collaborate, within a team, in a variety of roles and responsibilities</p>
+        <p><em>In student language.</em> I can work productively in different roles within a team.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-17">
+        <title>1.17 · Modular design</title>
+        <p><em>Official learning outcome.</em> use modular design to carry out a specific function, in hardware and/or software</p>
+        <p><em>In student language.</em> I can design a module with a clearly defined hardware or software function.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-18">
+        <title>1.18 · Systems and abstraction</title>
+        <p><em>Official learning outcome.</em> describe systems using abstraction, and explain the relationship between whole and parts</p>
+        <p><em>In student language.</em> I can describe a system through a simplified model and explain how its parts connect.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-19">
+        <title>1.19 · Stakeholders and users</title>
+        <p><em>Official learning outcome.</em> consider the perspectives of the variety of stakeholders including possible end users</p>
+        <p><em>In student language.</em> I can consider the different needs and views of stakeholders and users.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-20">
+        <title>1.20 · User experience</title>
+        <p><em>Official learning outcome.</em> consider the quality of the user experience when interacting with computing technologies, including the role of a user interface and the factors that contribute to its usability</p>
+        <p><em>In student language.</em> I can evaluate how design choices affect usability and user experience.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-21">
+        <title>1.21 · Comparing interfaces</title>
+        <p><em>Official learning outcome.</em> compare two user interfaces and identify different design decisions that shape the user experience</p>
+        <p><em>In student language.</em> I can compare interfaces and explain how design choices affect the user.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-1-22">
+        <title>1.22 · Reflecting on development</title>
+        <p><em>Official learning outcome.</em> reflect on the design and development process</p>
+        <p><em>In student language.</em> I can review my development process and identify what I would improve.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=17" visual="">NCCA specification, p. 16</url></p>
+      </assemblage>
+    </section>
+  </chapter>
+  <chapter xml:id="cs-2027-outcomes-strand-2">
+    <title>Core concepts</title>
+    <introduction>
+      <p>21 official outcomes. Use the links to move between requirements and teaching.</p>
+    </introduction>
+    <section xml:id="cs-2027-outcomes-2-1">
+      <title>Algorithms</title>
+      <assemblage xml:id="lo-cs-2027-2-1">
+        <title>2.1 · Creating programs</title>
+        <p><em>Official learning outcome.</em> create computer programs using programming concepts</p>
+        <p><em>In student language.</em> I can create a program using input, processing, output, variables, decisions, loops and modules.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-2">
+        <title>2.2 · Search and sorting</title>
+        <p><em>Official learning outcome.</em> use search and sorting algorithms and compare the limitations and advantages of each algorithm</p>
+        <p><em>In student language.</em> I can use search and sort algorithms and compare their strengths and limits.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-3">
+        <title>2.3 · Functionality and efficiency</title>
+        <p><em>Official learning outcome.</em> compare algorithms on functionality and algorithmic efficiency</p>
+        <p><em>In student language.</em> I can compare what algorithms do and the number of operations they need.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-2-2">
+      <title>Computer systems</title>
+      <assemblage xml:id="lo-cs-2027-2-4">
+        <title>2.4 · Computer layers and components</title>
+        <p><em>Official learning outcome.</em> describe the different layers and components of a computer including the operation of those components</p>
+        <p><em>In student language.</em> I can explain a computer's layers, components and operation.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-5">
+        <title>2.5 · Digital and analogue inputs and outputs</title>
+        <p><em>Official learning outcome.</em> compare digital and analogue inputs and outputs</p>
+        <p><em>In student language.</em> I can compare digital and analogue signals at inputs and outputs.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-6">
+        <title>2.6 · Logic gates</title>
+        <p><em>Official learning outcome.</em> describe the different types of logic gates</p>
+        <p><em>In student language.</em> I can describe logic gates and their truth tables.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-7">
+        <title>2.7 · Binary and hexadecimal operations</title>
+        <p><em>Official learning outcome.</em> explain why the binary and hexadecimal number systems are used in digital computing and perform basic numerical operations</p>
+        <p><em>In student language.</em> I can explain binary and hexadecimal representation and perform the required conversions and binary addition.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-8">
+        <title>2.8 · Web infrastructure</title>
+        <p><em>Official learning outcome.</em> explain what is meant by the world wide web, and outline what makes up the web infrastructure</p>
+        <p><em>In student language.</em> I can explain the web and the infrastructure that supports it.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=18" visual="">NCCA specification, p. 17</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-2-3">
+      <title>Data</title>
+      <assemblage xml:id="lo-cs-2027-2-9">
+        <title>2.9 · Data types</title>
+        <p><em>Official learning outcome.</em> use data types that are common to procedural high-level languages</p>
+        <p><em>In student language.</em> I can choose and use suitable data types in a program.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-10">
+        <title>2.10 · Character standards</title>
+        <p><em>Official learning outcome.</em> consider the importance of having standard character sets</p>
+        <p><em>In student language.</em> I can explain why computers need shared standards for representing text.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-11">
+        <title>2.11 · Encryption and decryption</title>
+        <p><em>Official learning outcome.</em> use a suitable cipher to encrypt/decrypt a message and outline how the RSA algorithm works</p>
+        <p><em>In student language.</em> I can encrypt and decrypt a message with a cipher and outline the RSA approach where required.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-12">
+        <title>2.12 · Flat file data processing</title>
+        <p><em>Official learning outcome.</em> use a flat file database to collect, store, clean and sort data</p>
+        <p><em>In student language.</em> I can collect, store, clean and sort data in a flat file database.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-13">
+        <title>2.13 · Data storage and management</title>
+        <p><em>Official learning outcome.</em> describe different approaches to data storage and management</p>
+        <p><em>In student language.</em> I can describe ways of storing and managing data.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-14">
+        <title>2.14 · Relational and non-relational databases</title>
+        <p><em>Official learning outcome.</em> compare relational with non-relational databases</p>
+        <p><em>In student language.</em> I can compare relational and non-relational approaches to databases.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-2-4">
+      <title>Modelling</title>
+      <assemblage xml:id="lo-cs-2027-2-15">
+        <title>2.15 · Models and simulations</title>
+        <p><em>Official learning outcome.</em> outline the benefits and limitations of modelling and running simulations in relevant situations</p>
+        <p><em>In student language.</em> I can explain what a model or simulation can help us understand and where it is limited.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-16">
+        <title>2.16 · Model quality</title>
+        <p><em>Official learning outcome.</em> evaluate the qualities of models</p>
+        <p><em>In student language.</em> I can evaluate a model's purpose, data, assumptions and outputs.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-17">
+        <title>2.17 · Decision-making algorithms</title>
+        <p><em>Official learning outcome.</em> use decision-making algorithms</p>
+        <p><em>In student language.</em> I can use decision-making algorithms suited to a problem.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-18">
+        <title>2.18 · Data and model decisions</title>
+        <p><em>Official learning outcome.</em> examine how data can influence the outputs and decisions of models</p>
+        <p><em>In student language.</em> I can investigate how a model's data affects its predictions or decisions.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-2-5">
+      <title>Evaluation and testing</title>
+      <assemblage xml:id="lo-cs-2027-2-19">
+        <title>2.19 · Debugging</title>
+        <p><em>Official learning outcome.</em> identify warnings and errors in computer code and modify as required</p>
+        <p><em>In student language.</em> I can diagnose warnings and errors and correct my code.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-20">
+        <title>2.20 · Evaluating programs</title>
+        <p><em>Official learning outcome.</em> reflect critically on, and identify limitations in, completed programs and suggest possible improvements</p>
+        <p><em>In student language.</em> I can identify a program's limitations and suggest worthwhile improvements.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-2-21">
+        <title>2.21 · Testing programs</title>
+        <p><em>Official learning outcome.</em> evaluate programs using various forms of testing</p>
+        <p><em>In student language.</em> I can use appropriate testing methods to evaluate a program.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=19" visual="">NCCA specification, p. 18</url></p>
+      </assemblage>
+    </section>
+  </chapter>
+  <chapter xml:id="cs-2027-outcomes-strand-3">
+    <title>Computer science in practice</title>
+    <introduction>
+      <p>9 official outcomes. Use the links to move between requirements and teaching.</p>
+    </introduction>
+    <section xml:id="cs-2027-outcomes-3-1">
+      <title>Applied learning task 1: Interactive websites</title>
+      <assemblage xml:id="lo-cs-2027-3-1">
+        <title>3.1 · User needs and requirements</title>
+        <p><em>Official learning outcome.</em> understand and list user needs and requirements before defining a solution</p>
+        <p><em>In student language.</em> I can establish users' needs before designing a website.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=20" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-3-2">
+        <title>3.2 · Creating a user interface</title>
+        <p><em>Official learning outcome.</em> create a user interface taking the quality of the user experience into account</p>
+        <p><em>In student language.</em> I can build an interface with attention to the user's experience.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=20" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-3-3">
+        <title>3.3 · An interactive website</title>
+        <p><em>Official learning outcome.</em> create an interactive website, using HTML/CSS, that can display information to meet a set of user needs</p>
+        <p><em>In student language.</em> I can create an HTML/CSS website that users can interact with and that meets their needs.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=20" visual="">NCCA specification, p. 19</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-3-2">
+      <title>Applied learning task 2: Analytics and modelling</title>
+      <assemblage xml:id="lo-cs-2027-3-4">
+        <title>3.4 · Preparing and representing data</title>
+        <p><em>Official learning outcome.</em> use the data preparation process and represent data graphically</p>
+        <p><em>In student language.</em> I can prepare data for analysis and communicate it through graphs.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=21" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-3-5">
+        <title>3.5 · Predictive models and scenarios</title>
+        <p><em>Official learning outcome.</em> create a data-based model that can test scenarios and make predictions</p>
+        <p><em>In student language.</em> I can create a model from data and use it to explore scenarios and predictions.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=21" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-3-6">
+        <title>3.6 · Interpreting data and model outputs</title>
+        <p><em>Official learning outcome.</em> analyse and interpret data, and outputs from models, in a way that informs decision-making</p>
+        <p><em>In student language.</em> I can explain how data and model outputs inform a decision.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=21" visual="">NCCA specification, p. 20</url></p>
+      </assemblage>
+    </section>
+    <section xml:id="cs-2027-outcomes-3-3">
+      <title>Applied learning task 3: Embedded systems</title>
+      <assemblage xml:id="lo-cs-2027-3-7">
+        <title>3.7 · Embedded inputs and outputs</title>
+        <p><em>Official learning outcome.</em> use inputs and outputs within an embedded system</p>
+        <p><em>In student language.</em> I can use the inputs and outputs of an embedded system.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=22" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-3-8">
+        <title>3.8 · Programming an embedded system</title>
+        <p><em>Official learning outcome.</em> create a program that utilises inputs and outputs</p>
+        <p><em>In student language.</em> I can write a program that processes inputs and controls outputs.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=22" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+      <assemblage xml:id="lo-cs-2027-3-9">
+        <title>3.9 · Embedded applications</title>
+        <p><em>Official learning outcome.</em> create applications using embedded systems</p>
+        <p><em>In student language.</em> I can create an embedded application with a useful purpose.</p>
+        <p>Progress: transition reference; lesson mapping planned. Compare with the <xref ref="learning-outcomes" text="custom">Current edition map</xref>.</p>
+        <p>Source: <url href="https://www.curriculumonline.ie/getmedia/e794b22c-902f-4a8d-babb-fc7610454198/SC-Computer-Science-ENG-INT.pdf#page=22" visual="">NCCA specification, p. 21</url></p>
+      </assemblage>
+    </section>
+  </chapter>
+</part>

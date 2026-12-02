@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-modelling">
+  <title>Models, simulations and decisions</title>
+  <objectives><title>Learning intentions</title><ul><li><p>State the assumptions and limits of a computational model.</p></li><li><p>Trace a queue simulation and compare two scenarios.</p></li><li><p>Separate verification of code from validation of a model.</p></li></ul></objectives>
+  <introduction><p>Would quicker service reduce a queue enough to justify a change? Purposeful learning uses a model to examine a decision before trying it in the real setting. This chapter introduces current outcomes <xref ref="lo-cs-current-1-9" text="custom">1.9</xref>, <xref ref="lo-cs-current-2-4" text="custom">2.4</xref>, <xref ref="lo-cs-current-3-8" text="custom">3.8</xref> and <xref ref="lo-cs-current-3-9" text="custom">3.9</xref>.</p></introduction>
+  <section xml:id="cs-queue-model"><title>Define a small model clearly</title>
+    <p>Suppose three customers arrive at times 0, 1 and 2 minutes. There is one server. Customers are served in arrival order, service takes exactly two minutes and nobody leaves the queue. These are assumptions, not measured facts about a particular canteen.</p>
+    <p>For each arrival, service starts at the later of the arrival time and the previous finish time. Waiting time is start minus arrival. Finish time is start plus service duration. This short model deliberately omits payment failures, different order sizes and interactions between servers.</p>
+    <example xml:id="cs-queue-worked"><title>Worked example: trace three customers</title><statement><p>Calculate each waiting time.</p></statement><solution><p>The first customer starts at 0, waits 0 and finishes at 2. The second arrives at 1 but starts at 2, waits 1 and finishes at 4. The third arrives at 2 but starts at 4, waits 2 and finishes at 6. The mean wait is <m>(0+1+2)/3=1</m> minute.</p></solution></example>
+    <program language="python" interactive="no"><code>
+def queue_waits(arrivals, service_minutes):
+    finish = 0
+    waits = []
+    for arrival in arrivals:
+        start = max(arrival, finish)
+        waits.append(start - arrival)
+        finish = start + service_minutes
+    return waits
+
+print(queue_waits([0, 1, 2], 2))
+</code></program>
+    <p>This introductory function assumes non-negative arrival times in nondecreasing order and a non-negative service duration. Its input contract must be checked before using it with other data.</p>
+    <exercise xml:id="cs-queue-supported"><title>With support</title><statement><p>Keep arrivals 0, 1 and 2. Change service time to 1 minute.</p><p><ol><li><p>For customer 1, use start 0 and finish 1.</p></li><li><p>For customer 2, choose the later of arrival 1 and previous finish 1.</p></li><li><p>Add one minute to find the finish time.</p></li><li><p>Subtract arrival from start to find the wait.</p></li><li><p>Repeat these steps for customer 3.</p></li></ol></p><table><title>Complete the trace</title><tabular><row header="yes"><cell>Customer</cell><cell>Arrival</cell><cell>Start</cell><cell>Finish</cell><cell>Wait</cell></row><row><cell>1</cell><cell>0</cell><cell>0</cell><cell>1</cell><cell>0</cell></row><row><cell>2</cell><cell>1</cell><cell>___</cell><cell>___</cell><cell>___</cell></row><row><cell>3</cell><cell>2</cell><cell>___</cell><cell>___</cell><cell>___</cell></row></tabular></table></statement><solution><p>Start times are 0, 1, 2; finish times are 1, 2, 3; all waiting times are zero. Under these assumptions the server becomes free exactly when the next customer arrives.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-model-evaluation"><title>Check the code and question the model</title>
+    <p><term>Verification</term> asks whether the code implements the intended rules. Compare it with a hand calculation and simple boundary cases. <term>Validation</term> asks whether those rules represent the real situation well enough for the decision. A perfectly implemented model can still make poor predictions if its assumptions are unrealistic.</p>
+    <exercise xml:id="cs-model-independent"><title>Try independently</title><statement><p>Use arrival times 0, 0, 3 and service duration 2. Predict the waits before running the code. Then explain why this result cannot prove what a real queue will be like tomorrow.</p></statement><solution><p>The start times are 0, 2 and 4; waits are 0, 2 and 1 minutes. Future arrival times and service durations may differ, and the model omits other factors. Its output is conditional on its inputs and assumptions.</p></solution></exercise>
+    <p>Compare scenarios using the same baseline inputs, then vary assumptions to test sensitivity. Record which change produced which effect. If a random simulation is used later, one run is not enough: report variability across runs and use reproducible seeds when comparing implementations.</p>
+    <p>An agent-based model represents individual entities following rules and interacting. Larger patterns can emerge from those interactions without being directly scripted. A simple example is a crowd forming lanes as individuals avoid collisions. The next chapter builds and evaluates a small agent-based traffic model. This queue calculation uses a different representation.</p>
+  </section>
+</chapter>

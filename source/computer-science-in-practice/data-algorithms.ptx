@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-data-algorithms">
+  <title>From raw data to a clear explanation</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Collect and store data with clear meanings and units.</p></li><li><p>Implement frequency, mean, median and mode algorithms.</p></li><li><p>Choose and explain a graph without overstating the evidence.</p></li></ul></objectives>
+  <introduction><p>A list of numbers is not yet a useful explanation. Purposeful learning asks what the numbers mean and what decision they can inform. This chapter develops <xref ref="lo-cs-current-2-18" text="custom">2.18</xref> and <xref ref="lo-cs-current-3-4" text="custom">3.4</xref><ndash/><xref ref="lo-cs-current-3-7" text="custom">3.7</xref>.</p></introduction>
+  <section xml:id="cs-data-collection"><title>Plan the record before collecting</title>
+    <p>A discrete variable has separate possible values. The number of customers is a count. A continuous variable can vary across a range. Waiting time is measured, even when rounded to whole minutes.</p>
+    <p>Define one record. For a queue study, it could contain an observation number, the time the person joined and the time service began. State how clocks are synchronised. Choose observation periods before collecting so that only quiet periods are not selected.</p>
+    <p>A CSV file stores rows of values separated by commas. A header names each field. For example, <c>observation,wait_minutes</c> makes the unit visible. Keep the original file. Save cleaned values separately, with a record of every change.</p>
+    <example xml:id="cs-cleaning-worked"><title>Worked example: inspect four records</title><statement><p>The recorded waiting times are <c>"2"</c>, <c>""</c>, <c>"-3"</c> and <c>"4.5"</c>. Decide what to do with each.</p></statement><solution><p>Convert 2 and 4.5 to numbers. Mark the blank as missing. Investigate −3 because a waiting duration cannot be negative. Do not silently replace either unsuitable entry with zero. Report that two valid readings remain from four records.</p></solution></example>
+    <exercise xml:id="cs-data-collection-practice"><title>Design a small study</title><statement><p>Plan a fictional canteen study with ten observations. Name the variable, unit, start and end event, and sampling period. Explain why collecting only your friends' waits could bias the result.</p></statement><solution><p>A suitable definition is minutes from joining the queue until service starts. A fixed observation period and clear selection rule make the process repeatable. Friends may arrive together or use the same service point, so they may not represent the whole queue.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-statistical-algorithms"><title>Build a frequency table</title>
+    <p>A frequency tells how many times a value appears. A dictionary can store each value with its count.</p>
+    <program language="python" interactive="no"><code>
+def frequencies(values):
+    counts = {}
+    for value in values:
+        counts[value] = counts.get(value, 0) + 1
+    return counts
+</code></program>
+    <p>For <c>[2, 3, 3, 4, 8]</c>, the counts are <c>{2: 1, 3: 2, 4: 1, 8: 1}</c>. <c>get(value, 0)</c> supplies zero when the value has not appeared before.</p>
+    <p>The mean adds the values and divides by their count. The median requires ordered values. With an odd count, choose the middle value. With an even count, average the two middle values.</p>
+    <program language="python" interactive="no"><code>
+def median(values):
+    ordered = sorted(values)
+    n = len(ordered)
+    if n == 0:
+        raise ValueError("Use at least one value")
+    middle = n // 2
+    if n % 2 == 1:
+        return ordered[middle]
+    return (ordered[middle - 1] + ordered[middle]) / 2
+
+def modes(values):
+    if not values:
+        raise ValueError("Use at least one value")
+    counts = frequencies(values)
+    highest = max(counts.values())
+    return sorted(x for x in counts if counts[x] == highest)
+</code></program>
+    <p>The mode function returns every value tied for the highest frequency. Under this explicit convention, <c>[1, 2, 3]</c> returns all three values. Some school conventions call that case <q>no mode</q>. State the convention instead of concealing the difference.</p>
+    <example xml:id="cs-statistics-worked"><title>Worked example: compare two sets</title><statement><p>Find the median and modes of <c>[4, 1, 4, 2]</c>.</p></statement><solution><p>Sorting gives <c>[1, 2, 4, 4]</c>. The middle indices are 1 and 2, containing 2 and 4. The median is 3. The only mode is 4. The mean is <m>11/4=2.75</m>.</p></solution></example>
+    <exercise xml:id="cs-statistics-independent"><title>Test a tie</title><statement><p>Predict the frequency table, mean, median and modes for <c>[2, 2, 5, 5]</c>. Then test an empty list and a one-value list. Explain the required result for each function.</p></statement><solution><p>The counts are 2:2 and 5:2. Mean and median are 3.5. Both 2 and 5 are modes. The frequency table of an empty list is empty; our mean, median and modes functions reject it. A one-value list has that value as its mean, median and only mode.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-data-graphs"><title>Make the comparison visible</title>
+    <p>Use a bar chart for category counts. Use a histogram for a continuous distribution grouped into intervals. Use a line graph when an ordered sequence, such as time, matters. Use a scatter plot to examine paired numerical variables.</p>
+    <figure xml:id="cs-wait-chart"><caption>Five invented waiting times</caption><image source="waiting-times.png" width="85%"><description><p>A frequency bar chart. Waiting time 2 minutes occurs once; 3 occurs twice; 4 occurs once; 8 occurs once. The vertical axis begins at zero.</p></description></image></figure>
+    <p>The chart preserves the value 8, which a mean alone could hide. It labels both axes and the unit. Its count axis starts at zero, so bar lengths make a fair visual comparison.</p>
+    <exercise xml:id="cs-graph-independent"><title>Choose a useful display</title><statement><p>You record temperature every minute for an hour. Choose a graph for change over time. Then choose a display to compare the distribution of temperatures across two rooms. Explain what each display would show.</p></statement><solution><p>A line graph shows the ordered temperature readings over time. Histograms with matching intervals or comparative box plots can compare distributions. A time graph preserves sequence; a distribution graph summarises variation and does not preserve the exact order.</p></solution></exercise>
+    <p><em>Decision statement.</em> Name the question. Give the relevant result. State one limitation. Propose a next action that the evidence supports. A small observational study can suggest where to investigate; it cannot by itself prove what caused a change.</p>
+  </section>
+</chapter>

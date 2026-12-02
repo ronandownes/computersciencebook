@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-core-concepts">
+  <title>Core concepts: from an algorithm to a program</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Trace variables through a short Python program.</p></li><li><p>Use selection, iteration and a function in a simple problem.</p></li><li><p>Choose test cases and use a failed test to find a logical error.</p></li></ul></objectives>
+  <introduction><p>A checkout program must work for an empty order as well as an ordinary purchase. Purposeful learning connects code with a clear requirement and evidence that it works. These lessons introduce parts of <xref ref="lo-cs-current-2-6" text="custom">2.6</xref>, <xref ref="lo-cs-current-2-7" text="custom">2.7</xref>, <xref ref="lo-cs-current-2-9" text="custom">2.9</xref>, <xref ref="lo-cs-current-2-16" text="custom">2.16</xref> and <xref ref="lo-cs-current-2-20" text="custom">2.20</xref>. Functions, recursion, modules and additional data types are developed in the following chapters. Examples use Python 3 and can be run in a local interpreter; they do not submit student data anywhere.</p></introduction>
+  <section xml:id="lesson-python-variables"><title>Predict before you run</title>
+    <p>A <term>variable</term> associates a name with a value. In Python, <c>=</c> assigns a value; <c>==</c> tests equality. A sequence of instructions runs in order. The following imaginary menu uses integer cents to make the price calculation exact: a burger costs 600 cents and a portion of chips costs 300 cents.</p>
+    <program language="python" interactive="no"><code>
+burgers = 2
+chips = 1
+total_cents = 600 * burgers + 300 * chips
+print(total_cents)
+</code></program>
+    <example xml:id="example-python-trace"><title>Worked example: trace the values</title><statement><p>What does this program print?</p></statement><solution><p>After the first two assignments, <c>burgers</c> is 2 and <c>chips</c> is 1. The expression evaluates to <m>600(2)+300(1)=1500</m>. The program prints <c>1500</c>, meaning 1500 cents or €15. It does not print a euro symbol unless instructed.</p></solution></example>
+    <exercise xml:id="ex-python-scaffold"><title>With support</title><statement><p>Change the quantities to three burgers and two portions of chips. Complete the arithmetic before running the program: <m>600(\square)+300(\square)=\square</m>.</p></statement><solution><p><m>600(3)+300(2)=2400</m> cents, or €24.</p></solution></exercise>
+    <p>The numbers are <term>integers</term>. A value such as <c>"burgers"</c> is a string of characters. A true-or-false result such as <c>total_cents &gt;= 1500</c> is a Boolean. Choosing a data type is part of representing the problem accurately.</p>
+  </section>
+  <section xml:id="lesson-python-functions"><title>Give one useful calculation a name</title>
+    <p>A <term>function</term> groups a task so that we can call it with different inputs. In this example, <c>burgers</c> and <c>chips</c> are parameters. We assume each argument is an integer; the function rejects negative quantities. The <xref ref="cs-input-validation" text="custom">input-validation lesson</xref> handles unsuitable text.</p>
+    <program language="python" interactive="no"><code>
+def order_total(burgers, chips):
+    if burgers &lt; 0 or chips &lt; 0:
+        raise ValueError("Quantities must not be negative")
+    return 600 * burgers + 300 * chips
+
+print(order_total(2, 1))
+print(order_total(0, 0))
+</code></program>
+    <p>The <c>if</c> statement uses <term>selection</term>: a condition controls which action happens. Indentation marks the instructions belonging to the function and to the conditional branch. <c>return</c> supplies the result to the code that called the function.</p>
+    <exercise xml:id="ex-python-independent"><title>Try independently</title><statement><p>Predict the results of <c>order_total(1, 0)</c>, <c>order_total(0, 4)</c> and <c>order_total(-1, 2)</c>. Explain why a negative total would be unsuitable feedback for the third call.</p></statement><solution><p>The first two return 600 and 1200 cents. The third raises a <c>ValueError</c> because a quantity is negative. An arithmetic result would disguise invalid input as an ordinary order.</p></solution></exercise>
+    <p>To process several orders, use <term>iteration</term>, which repeats a block. Keep the <c>order_total</c> function definition above and add the following code below it. Trace the change in <c>day_total</c> after each pass.</p>
+    <program language="python" interactive="no"><code>
+orders = [(2, 1), (1, 0), (0, 2)]
+day_total = 0
+for burgers, chips in orders:
+    day_total = day_total + order_total(burgers, chips)
+print(day_total)
+</code></program>
+    <p>The running values are 1500, 2100 and 2700 cents. The <c>for</c> loop visits each pair in the list. Compare this loop with the collections and functions in the next chapters.</p>
+  </section>
+  <section xml:id="lesson-python-testing"><title>A test should expose a possible mistake</title>
+    <table><title>A small test plan</title><tabular><row header="yes"><cell>Inputs</cell><cell>Expected behaviour</cell><cell>Reason</cell></row><row><cell>2, 1</cell><cell>1500 cents</cell><cell>Typical order</cell></row><row><cell>0, 0</cell><cell>0 cents</cell><cell>Empty-order boundary</cell></row><row><cell>0, 2</cell><cell>600 cents</cell><cell>One product absent</cell></row><row><cell>-1, 2</cell><cell>Reject input</cell><cell>Invalid quantity</cell></row></tabular></table>
+    <exercise xml:id="ex-python-debug"><title>Find and explain the bug</title><statement><p>A programmer writes <c>return 600 * burgers + 300</c>. Which of the four tests expose the incorrect price expression? Repair it and explain why the ordinary 2,1 test is insufficient.</p></statement><solution><p>The 2,1 test passes by coincidence because one portion of chips costs 300 cents. The 0,0 and 0,2 tests expose the error. The negative-input test checks the validation branch, so it does not expose this price-expression error. Repair the expression to <c>600 * burgers + 300 * chips</c>. Different tests must examine different possible failures.</p></solution></exercise>
+    <p><em>Review.</em> Explain one assignment, one condition, one iteration and one function call in your own words. Run the supplied <c>examples/order_total.py</c> and <c>examples/check_examples.py</c> after making predictions. The executable examples contain the same worked calculations and checks.</p>
+    <p><em>Next lessons.</em> Logic and truth tables; searching and sorting; binary and character encoding; computer systems and networks; richer data structures and systematic testing. See <xref ref="cs-current-outcomes-strand-2" text="title"/>.</p>
+  </section>
+</chapter>

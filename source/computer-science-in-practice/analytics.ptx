@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-in-practice">
+  <title>Computer science in practice: a small data investigation</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Define a question that data might help answer.</p></li><li><p>Prepare a small dataset and trace a mean algorithm.</p></li><li><p>Use results to suggest a next step while stating limits of the evidence.</p></li></ul></objectives>
+  <introduction><p>How long do customers wait at a canteen? Purposeful learning connects a computational artefact with a decision someone wants to make. This investigation develops current Analytics outcomes <xref ref="lo-cs-current-3-4" text="custom">3.4</xref>, <xref ref="lo-cs-current-3-5" text="custom">3.5</xref> and <xref ref="lo-cs-current-3-7" text="custom">3.7</xref>.</p><p>Work through the canteen example. Then collect suitable data for your own question. Record your choices, test your calculations and explain the limits of your conclusion. The following chapter extends the algorithms and charts.</p></introduction>
+  <section xml:id="lesson-data-investigation"><title>Begin with a question and a data definition</title>
+    <p>Use this invented dataset of waiting times, in minutes: <m>2,3,3,4,8</m>. A waiting time begins when a person joins the queue and ends when service starts. A definition matters: mixing <q>time until service starts</q> with <q>time until the order is collected</q> would combine different measurements.</p>
+    <p>Start with the question, <q>What do these five observations suggest about waiting time, and what would we need to measure next?</q> No names or student identifiers are needed. In a classroom investigation, agree collection arrangements with the teacher and use only the information the question requires.</p>
+    <example xml:id="example-waiting-mean"><title>Worked example: turn a calculation into an algorithm</title><statement><p>Calculate the mean without calling a built-in mean function.</p></statement><solution><p>Maintain a running total and count the observations:</p><p><md>\bar{x}=\frac{2+3+3+4+8}{5}=\frac{20}{5}=4.</md></p><p>The mean of this illustrative sample is four minutes.</p></solution></example>
+    <program language="python" interactive="no"><code>
+def mean_wait(values):
+    if len(values) == 0:
+        raise ValueError("At least one waiting time is needed")
+    total = 0
+    for value in values:
+        if value &lt; 0:
+            raise ValueError("A waiting time cannot be negative")
+        total = total + value
+    return total / len(values)
+
+waits = [2, 3, 3, 4, 8]
+print(mean_wait(waits))
+</code></program>
+    <p>The function assumes a list of numerical values in a consistent unit. The empty-list check prevents division by zero. The non-negative check prevents impossible waiting times. Data validation also needs to check that the recorded values match the agreed meaning; a number can be syntactically valid and still measure the wrong thing.</p>
+    <exercise xml:id="ex-mean-supported"><title>With support</title><statement><p>For <m>1,2,2,5</m>, record the running total after each step. Then divide by the number of observations. Predict the output for a one-value list <c>[7]</c>.</p></statement><solution><p>The running totals are 1, 3, 5 and 10; the mean is <m>10/4=2.5</m> minutes. A one-value list <c>[7]</c> has mean 7.</p></solution></exercise>
+  </section>
+  <section xml:id="lesson-cleaning-and-decisions"><title>Clean carefully, then interpret</title>
+    <p>Suppose the raw values are <c>"2 min"</c>, <c>"3 min"</c>, <c>""</c>, <c>"8 min"</c>. Keep the raw data. Document the conversion to numerical minutes. Mark the blank value as missing; replacing it with zero would falsely describe someone who did not wait. Report both the original observation count and the number available for analysis.</p>
+    <exercise xml:id="ex-data-independent"><title>Try independently</title><statement><p>Use the clean dataset <m>2,3,3,4,8</m>. Find the median and mode as well as the mean. Would you describe the waiting time using only the mean? Propose one useful follow-up observation.</p></statement><solution><p>The median is 3 minutes, the mode is 3 minutes and the mean is 4 minutes. The value 8 raises the mean. A single summary hides the distribution and the small sample. Follow-up data could compare the same clearly defined time interval at different points in lunch or on different days, with an agreed sampling method.</p></solution></exercise>
+    <exercise xml:id="ex-data-evaluate"><title>Check a claim</title><statement><p>A group says, <q>Our five observations prove that a new till will reduce the queue.</q> What can their evidence support, and what is missing?</p></statement><solution><p>The observations describe a small sample under the existing conditions. They do not measure the effect of a new till. The group could investigate bottlenecks, gather a wider sample and compare a carefully designed trial or justified simulation, stating assumptions and other factors that may change.</p></solution></exercise>
+    <p><em>Evidence to keep.</em> Your question, data definition, original and cleaned data, algorithm, test cases, result, limitation and one justified next step. For paired classroom work, rotate analyst and tester roles and record each person's contribution.</p>
+  </section>
+  <section xml:id="lesson-applied-learning-roadmap"><title>Four applied learning tasks in the current specification</title>
+    <p>The current course connects practices and core concepts through four tasks. The September 2027 specification has three tasks and a different set of outcome numbers; its separate reference appears in <xref ref="learning-outcomes-2027" text="title"/>.</p>
+    <table><title>Current course project directions</title><tabular width="100%"><col width="28%"/><col width="40%"/><col width="26%"/><row header="yes"><cell>Task</cell><cell>Possible classroom direction</cell><cell>Teaching in this book</cell></row><row><cell><p>Interactive information systems</p></cell><cell><p>A useful information website backed by a database</p></cell><cell><p>Working website and tests</p></cell></row><row><cell><p>Analytics</p></cell><cell><p>A small data investigation</p></cell><cell><p>Data algorithms and graphs</p></cell></row><row><cell><p>Modelling and simulation</p></cell><cell><p>Compare queue-management scenarios</p></cell><cell><p>Queue and agent models</p></cell></row><row><cell><p>Embedded systems</p></cell><cell><p>A simple sensor-controlled device</p></cell><cell><p>micro:bit code and investigation</p></cell></row></tabular></table>
+    <p>Project directions above are teaching suggestions. The separate assessed coursework must follow the relevant SEC brief and current official guidance. This book's initial purpose is to establish concepts, practice and a traceable learning-outcome map.</p>
+  </section>
+</chapter>

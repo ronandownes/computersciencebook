@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+output/
+generated-assets/
+*.log
+*.aux
+*.toc
+*.out
+*.synctex.gz
+.DS_Store
+logs/
+examples/*.sqlite3
+source/generated/

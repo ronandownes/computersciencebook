@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-testing-projects">
+  <title>Test, improve and explain your work</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Choose tests for a component, an integrated system and a user task.</p></li><li><p>Find a cause before changing code.</p></li><li><p>Evaluate immediate and longer-term outcomes.</p></li><li><p>Record a fair contribution to a collaborative project.</p></li></ul></objectives>
+  <introduction><p>A program ran once. Is it ready for someone else to use? Purposeful learning asks for evidence tied to requirements. This chapter develops <xref ref="lo-cs-current-1-19" text="custom">1.19</xref><ndash/><xref ref="lo-cs-current-1-23" text="custom">1.23</xref> and <xref ref="lo-cs-current-2-19" text="custom">2.19</xref><ndash/><xref ref="lo-cs-current-2-22" text="custom">2.22</xref>.</p></introduction>
+  <section xml:id="cs-testing-stages"><title>Test at several levels</title>
+    <p>A unit test checks a small component, such as a pricing function. An integration test checks that components work together. A system test checks the complete application. An acceptance test asks whether the system meets the user's agreed requirements.</p>
+    <table><title>One requirement, several checks</title><tabular width="100%"><col width="22%"/><col width="72%"/><row header="yes"><cell>Level</cell><cell>Example evidence</cell></row><row><cell>Unit</cell><cell>The price function returns 900 cents for two soups at 450 cents.</cell></row><row><cell>Integration</cell><cell>The form's quantity reaches the price function as an integer.</cell></row><row><cell>System</cell><cell>A complete order is calculated, saved and displayed.</cell></row><row><cell>Acceptance</cell><cell>A user completes the agreed task and understands the result.</cell></row></tabular></table>
+    <p>Regression testing repeats earlier checks after a change. It asks whether a new feature broke existing behaviour. A new discount feature should not change an order that receives no discount.</p>
+    <example xml:id="cs-test-design-worked"><title>Worked example: a discount boundary</title><statement><p>An order receives a 10% discount when its subtotal is at least 2,000 cents. Choose three boundary tests.</p></statement><solution><p>Use 1,999, 2,000 and 2,001 cents. The first gets no discount; the other two qualify. Agree the rounding rule before testing the final amount because a percentage can produce a fraction of a cent.</p></solution></example>
+    <exercise xml:id="cs-testing-independent"><title>Find the missing check</title><statement><p>Every pricing function test passes, but the form sends quantities as text. Which testing level could reveal the problem? Write one test and its expected result.</p></statement><solution><p>An integration test checks the form-to-function connection. Enter the text <q>2</q> through the form and verify that it is converted to the integer 2 before calculation. The expected total must match a hand calculation.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-input-validation"><title>Handle unsuitable text clearly</title>
+<p><c>input()</c> returns text. A quantity needs a non-negative integer. Use a separate function to check that contract. Then let the interface decide how to respond.</p>
+<program language="python" interactive="no"><code>
+def parse_quantity(text):
+    value = int(text)
+    if value &lt; 0:
+        raise ValueError("Use zero or a positive whole number")
+    return value
+
+while True:
+    try:
+        quantity = parse_quantity(input("Quantity: "))
+        break
+    except ValueError:
+        print("Enter a whole number such as 0, 1 or 2.")
+</code></program>
+<p><c>try</c> attempts the conversion and check. If either raises <c>ValueError</c>, <c>except</c> displays a useful prompt. The loop then asks again. A valid input reaches <c>break</c>, which ends the loop.</p>
+<example xml:id="cs-validation-worked"><title>Worked example: recover from a mistake</title><statement><p>The user types <q>two</q>, then <q>2</q>. Trace the behaviour.</p></statement><solution><p>The first conversion fails. The program displays the whole-number prompt and asks again. The second conversion produces integer 2. It passes the non-negative check, so the loop finishes with quantity 2.</p></solution></example>
+<exercise xml:id="cs-validation-supported"><title>Check the boundary</title><statement><p><ol><li><p>Predict the result for text <q>0</q>.</p></li><li><p>Predict the result for text <q>-1</q>.</p></li><li><p>Identify which line rejects the negative value.</p></li></ol></p></statement><solution><p><q>0</q> returns integer zero. <q>-1</q> converts to −1, then the explicit negative check raises an error. Conversion and range checking are different steps.</p></solution></exercise>
+<exercise xml:id="cs-validation-independent"><title>Test a different contract</title><statement><p>Modify the parser to allow quantities from 1 to 20 inclusive. Choose boundary tests and one text test. Explain the expected outcome of each.</p></statement><solution><p>Reject when the value is less than 1 or greater than 20. Test <q>0</q>, <q>1</q>, <q>20</q>, <q>21</q> and <q>two</q>. Only <q>1</q> and <q>20</q> are accepted. A test for <q>1.5</q> should also fail because the contract requires a whole number.</p></solution></exercise>
+</section><section xml:id="cs-debugging-process"><title>Use the failure as evidence</title>
+    <p>A syntax error prevents code from being interpreted as written. A runtime error occurs while it runs, such as dividing by zero. A logical error produces an unsuitable result even though the program runs. A warning can identify a risky or discouraged practice without stopping execution.</p>
+    <p>First reproduce the failure. Reduce it to a small input. Compare expected and actual values. Trace the relevant steps. Change the cause, then repeat both the failing test and the wider test set.</p>
+    <program language="python" interactive="no"><code>
+def mean_bad(values):
+    total = 0
+    for value in values:
+        total = value
+    return total / len(values)
+</code></program>
+    <exercise xml:id="cs-debugging-practice"><title>Explain before repairing</title><statement><p>Trace <c>mean_bad([2, 4])</c>. Give its actual output, the expected output and the faulty step. Then name a separate failure for an empty list.</p></statement><solution><p>The total becomes 2, then 4. The function returns 2, but the mean should be 3. Replace <c>total = value</c> with <c>total = total + value</c>. An empty list causes division by zero, so it needs an explicit rule such as a clear exception.</p></solution></exercise>
+    <p>A passing test is evidence for its cases. It does not show that the code has no possible faults. Reviews, clearer structure and precise input contracts complement tests.</p>
+  </section>
+  <section xml:id="cs-evaluate-effects"><title>Look beyond the first successful run</title>
+    <p>Short-term evaluation can check whether users complete a task accurately today. Longer-term evaluation can examine maintenance, changing data, continued access and unintended effects. Define a measure and an observation period for each claim.</p>
+    <example xml:id="cs-evaluation-worked"><title>Worked example: an automatic reminder</title><statement><p>A library reminder system sends messages correctly during a one-day trial. What remains to be evaluated?</p></statement><solution><p>Check whether messages go to the right people as records change. Examine incorrect reminders and the effort needed to correct them. Compare overdue returns over similar periods. Ask whether users understand the messages. Sending correctly is one part of success.</p></solution></example>
+    <exercise xml:id="cs-effects-independent"><title>Make an improvement measurable</title><statement><p>Your interface uses shorter instructions. Write a claim about the improvement. Then describe evidence that could support or challenge it.</p></statement><solution><p>A testable claim is that users make fewer input mistakes on the same task. Compare errors and assistance with the previous version using comparable tasks. Also ask whether any essential information was lost. Shorter wording is useful only if meaning remains clear.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-project-cycle"><title>Keep a clear development record</title>
+    <p>Use four headings in a brief project log: decision, reason, test and next step. Save versions of code so a change can be reviewed or reversed. Attribute external code and ideas. Explain any adaptation in your own words.</p>
+    <p>Agree roles before a collaborative task. Rotate roles so everyone practises design, coding and testing. Record individual contributions. When opinions differ, return to requirements and evidence rather than allowing one person's confidence to decide.</p>
+    <exercise xml:id="cs-project-independent"><title>Plan a complete learning task</title><statement><p>Choose a data website, analysis, simulation or embedded system. State a user need. Identify three requirements. Plan one component test and one user test. Assign roles. Finish with one limitation and one next improvement.</p></statement><solution><p>A strong plan connects every artefact to the need. For a queue analysis, requirements could include consistent units, a documented cleaning rule and a readable graph. Test a known dataset by hand. Ask another group to interpret the graph. Note the sample's limits before proposing a change.</p></solution></exercise>
+    <p>The classroom applied learning tasks develop skills through collaboration. The separately assessed coursework follows its own official brief and individual requirements. Check the relevant guidance before using a classroom project as assessed work.</p>
+  </section>
+</chapter>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-websites">
+  <title>Interactive information systems</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Identify a useful information need before designing a website.</p></li><li><p>Represent related records with keys and a simple relational schema.</p></li><li><p>Distinguish a static page, an interactive interface and a database-backed system.</p></li></ul></objectives>
+  <introduction><p>Can a club member find available equipment without asking three different people? Purposeful learning begins with this information need. This chapter develops current outcomes <xref ref="lo-cs-current-3-1" text="custom">3.1</xref>, <xref ref="lo-cs-current-3-2" text="custom">3.2</xref> and <xref ref="lo-cs-current-3-3" text="custom">3.3</xref>.</p><p>You will plan the data, build a page and run a working website. The supplied example includes automated checks. You must still test your own changes with users and evaluate how well the system meets their needs.</p></introduction>
+  <section xml:id="cs-relational-data"><title>Store each fact in a suitable place</title>
+    <p>A relational database organises data into tables of records and fields. In a club example, an <c>items</c> table could store an item identifier, name and category. A <c>bookings</c> table could store a booking identifier, item identifier and time slot. A primary key uniquely identifies a record. A foreign key refers to a record in another table.</p>
+    <table><title>Two related tables</title><tabular><row header="yes"><cell>Table</cell><cell>Fields</cell><cell>Relationship</cell></row><row><cell>items</cell><cell>item_id, name, category</cell><cell>item_id identifies an item</cell></row><row><cell>bookings</cell><cell>booking_id, item_id, slot</cell><cell>item_id refers to items</cell></row></tabular></table>
+    <p>Repeating an item's name inside every booking creates unnecessary opportunities for inconsistent spelling. Keeping the descriptive fact in one place makes correction easier. The system must still enforce its rules: a relationship alone does not prevent two bookings for the same item and time.</p>
+    <example xml:id="cs-sql-worked"><title>Worked example: retrieve a useful answer</title><statement><p>The items table contains 1, <q>Camera</q>, <q>Media</q>; 2, <q>Tripod</q>, <q>Media</q>; and 3, <q>Ball</q>, <q>Sport</q>. What does this query request?</p></statement><solution><p><c>SELECT name FROM items WHERE category = 'Media' ORDER BY name;</c> selects the names of Media items and sorts those names. The result is Camera followed by Tripod. It does not claim either item is available, because no booking records have been checked.</p></solution></example>
+    <exercise xml:id="cs-database-practice"><title>Try independently</title><statement><p>Why is an item's name a poor primary key if two cameras have the same model name? Suggest a better key and a test for accidental duplicate booking.</p></statement><solution><p>The name may not be unique or stable. Use a unique item identifier. Try to create two bookings with the same item and time slot and verify the second is rejected or handled according to the agreed rule.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-web-structure"><title>Separate structure, appearance and behaviour</title>
+    <p>HTML describes a page's structure and content. CSS controls its presentation. JavaScript can respond to actions in the browser. A database-backed service retrieves or changes shared records on the server. A page that responds to a click is interactive, but it does not automatically save a shared booking.</p>
+    <program language="html" interactive="no"><code>
+&lt;main&gt;
+  &lt;h1&gt;Club equipment&lt;/h1&gt;
+  &lt;p&gt;Choose an item and check its availability.&lt;/p&gt;
+  &lt;label for="item"&gt;Item&lt;/label&gt;
+  &lt;select id="item"&gt;
+    &lt;option value="1"&gt;Camera&lt;/option&gt;
+    &lt;option value="2"&gt;Tripod&lt;/option&gt;
+  &lt;/select&gt;
+&lt;/main&gt;
+</code></program>
+    <p>This fragment provides a heading, description and labelled selector. It does not query a database or submit a booking. Keep those claims separate while building the system in small, testable steps.</p>
+    <exercise xml:id="cs-website-independent"><title>Develop the next step</title><statement><p>Write three acceptance tests for the equipment website. Include one ordinary booking, one unavailable item and one accessibility check. State the expected result for each.</p></statement><solution><p>An available item should produce a clearly identified confirmation; an unavailable time should explain the conflict and preserve useful entries; a keyboard user should reach each control, understand its label and complete the task. These tests need a real implementation before they can pass.</p></solution></exercise>
+    <p>When implementing a database-backed service, validate requests on the server as well as in the browser and use parameterised database queries. The next section constructs a working local server. A public multi-user service would require additional design, including authentication and security review.</p>
+  </section>
+<section xml:id="cs-working-website"><title>Build the working local website</title>
+<p>The complete example is supplied as <c>examples/equipment_website.py</c>. It uses only Python's standard library. The page lets a user choose a category. The server queries a real SQLite database and returns the matching equipment.</p>
+<figure><caption>One request and its response</caption><image source="website-request.png" width="95%"><description><p>The browser sends a category request to the Python server. The server queries SQLite. Matching records return to the server, which sends an HTML page to the browser.</p></description></image></figure>
+<p>Use fictional records while learning. The initial data contain two Media items and one Sport item. The database stores text labels, integer prices in cents and real-valued masses in kilograms.</p>
+<program language="sql" interactive="no"><code>
+CREATE TABLE categories (
+    category_id INTEGER PRIMARY KEY,
+    label TEXT NOT NULL UNIQUE
+);
+CREATE TABLE items (
+    item_id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    category_id INTEGER REFERENCES categories(category_id),
+    price_cents INTEGER,
+    mass_kg REAL
+);
+</code></program>
+<p>The supplied program also adds checks to reject negative prices and masses. It turns on foreign-key enforcement when creating the data. A join connects an item's category identifier with the category label.</p>
+<program language="sql" interactive="no"><code>
+SELECT items.name, categories.label, items.price_cents
+FROM items JOIN categories USING(category_id)
+WHERE categories.label = ?
+ORDER BY items.name;
+</code></program>
+<p>The question-mark placeholder receives the user's selected value. It is not replaced by joining user text into SQL. Parameter binding keeps the query's structure separate from its data.</p>
+<p><ol><li><p>Download and extract the <url href="https://ronandownes.github.io/computersciencebook/downloads/examples.zip" visual="">book's Python examples</url>.</p></li><li><p>Open a terminal in the folder containing the examples.</p></li><li><p>Run <c>python equipment_website.py</c>.</p></li><li><p>Open <c>http://127.0.0.1:8000</c> in your browser.</p></li><li><p>Select Media and press Show items. Check that Camera and Tripod appear.</p></li><li><p>Stop the program with Ctrl+C.</p></li></ol>
+</p><p>The server listens only on your own computer. It is a learning server. Publishing a multi-user service requires additional design. The database file is created beside the script. Its initialisation preserves existing rows.</p>
+<example xml:id="cs-website-worked"><title>Worked example: explain the data journey</title><statement><p>The user selects Sport. Follow the request.</p></statement><solution><p>The browser sends the category in the URL query. Python reads it. SQLite selects matching rows. Python escapes record text before placing it in HTML. The browser displays Ball and its fictional daily price of €1.00.</p></solution></example>
+<exercise xml:id="cs-website-supported"><title>Check the controls</title><statement><p>First choose All categories. Count the rows. Then choose Media. Finally use only the keyboard to select Sport and submit.</p></statement><solution><p>The original data give three, two and one rows respectively. A keyboard user should reach the labelled selector and button. Visible focus helps show which control is active.</p></solution></exercise>
+<exercise xml:id="cs-website-extension"><title>Make an independent change</title><statement><p>Add a fictional item with a new identifier and an existing category identifier. Predict the changed result count. Then display mass as another table column. Write one test for your change.</p></statement><solution><p>The new item should appear only in All categories and its own category. Extend the SELECT fields and row rendering consistently. Test the exact expected item name, category and mass. Changing only the table heading would not retrieve the new field.</p></solution></exercise>
+<p>Reference: <url href="https://docs.python.org/3/library/sqlite3.html" visual="">Python's sqlite3 documentation</url> explains connections and parameterised queries. <url href="https://docs.python.org/3/library/http.server.html" visual="">Python's HTTP server documentation</url> describes the local server components.</p>
+</section></chapter>

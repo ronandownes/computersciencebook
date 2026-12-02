@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-problem-solving">
+  <title>From a problem to a program</title>
+  <objectives>
+      <title>What you will be able to do</title>
+      <ul>
+        <li><p>Break a problem into inputs, processing and outputs.</p></li>
+        <li><p>Write and trace a precise algorithm before running code.</p></li>
+        <li><p>Read and modify a short Python program.</p></li>
+        <li><p>Choose tests, explain a mistake and justify an improvement.</p></li>
+      </ul>
+    </objectives>
+  <introduction>
+    <p>A canteen volunteer needs to calculate orders quickly and correctly. Burgers cost €6 each and portions of chips cost €3 each. Our first question is practical: <em>how can a computer help the volunteer charge the right amount?</em> A useful solution begins with understanding the job, then planning precise steps, tracing them and checking the result.</p>
+    <p>This chapter develops current-specification learning outcomes <xref ref="lo-cs-current-1-1" text="custom">1.1</xref>, <xref ref="lo-cs-current-1-3" text="custom">1.3</xref>, <xref ref="lo-cs-current-1-6" text="custom">1.6</xref>, <xref ref="lo-cs-current-1-7" text="custom">1.7</xref>, <xref ref="lo-cs-current-1-22" text="custom">1.22</xref>, <xref ref="lo-cs-current-2-5" text="custom">2.5</xref>, <xref ref="lo-cs-current-2-6" text="custom">2.6</xref>, <xref ref="lo-cs-current-2-7" text="custom">2.7</xref>, <xref ref="lo-cs-current-2-16" text="custom">2.16</xref> and <xref ref="lo-cs-current-2-20" text="custom">2.20</xref>. It introduces these outcomes; one small program does not complete their full scope.</p>
+    </introduction>
+  <section xml:id="cs-canteen-understand">
+    <title>Understand the user and the problem</title>
+    <p>Ask what the volunteer needs to enter and what must appear on the screen. For this first version, the inputs are the number of burgers and the number of portions of chips. The output is the total price in euro. Quantities must be whole numbers greater than or equal to zero. We agree that an empty order returns €0.</p>
+    <p>Before building anything, test your understanding with a small example: two burgers and one portion of chips cost <m>2(6)+1(3)=15</m> euro. This hand calculation is an independent check on the program we will create.</p>
+    <p><term>Decomposition</term> means dividing the problem into manageable parts. Here the parts are reading quantities, calculating each subtotal, combining them and displaying the answer. <term>Abstraction</term> means keeping the details relevant to our purpose. We need prices and quantities. We do not need the customer's name, the colour of the plate or the cooking method to calculate this total.</p>
+    <p>Those excluded details are not unimportant in every situation. A kitchen order system might need cooking instructions. A queue investigation might need waiting times. The purpose determines which details our model includes.</p>
+  </section>
+  <section xml:id="cs-canteen-algorithm">
+    <title>Worked example: a precise algorithm</title>
+    <p>An <term>algorithm</term> is a precise procedure for carrying out a task. <term>Pseudocode</term> expresses that procedure in readable steps without requiring the exact syntax of a programming language. The following algorithm assumes the entered quantities are whole numbers.</p>
+    <example xml:id="cs-canteen-worked">
+      <title>Calculate an order</title>
+      <statement><p>Design an algorithm for the canteen total, including the agreed rule that quantities cannot be negative.</p></statement>
+      <solution>
+        <pre>READ number of burgers
+READ number of portions of chips
+IF either quantity is negative
+    DISPLAY "Counts cannot be negative."
+ELSE
+    burger subtotal = 6 × number of burgers
+    chips subtotal = 3 × number of portions of chips
+    total = burger subtotal + chips subtotal
+    DISPLAY total in euro
+END IF</pre>
+        <p>The order of steps matters: read a quantity before using it. The decision creates two possible routes. A negative quantity produces a message; valid quantities lead to a calculation. The prices are fixed values in this version. The quantities, subtotals and total can change from order to order.</p>
+      </solution>
+    </example>
+    <p>A <term>variable</term> is a named place to refer to a value during a program. Choose names that communicate their meaning: <c>burgers</c> is easier to interpret than <c>x</c> here. In mathematics, <m>6b+3c</m> is a compact rule. The algorithm adds the instructions that tell a user and computer how to apply that rule.</p>
+  </section>
+  <section xml:id="cs-canteen-tracing">
+    <title>Trace before you run</title>
+    <p>To <term>trace</term> an algorithm, follow its steps and record the values they produce. For two burgers and one portion of chips, the quantities are valid, so the calculation route runs.</p>
+    <table xml:id="cs-canteen-trace-table">
+      <title>A trace for two burgers and one portion of chips</title>
+      <tabular>
+        <row header="yes"><cell>Step</cell><cell>Calculation</cell><cell>Stored value</cell></row>
+        <row><cell>Burger subtotal</cell><cell><m>6\times2</m></cell><cell>12</cell></row>
+        <row><cell>Chips subtotal</cell><cell><m>3\times1</m></cell><cell>3</cell></row>
+        <row><cell>Total</cell><cell><m>12+3</m></cell><cell>15</cell></row>
+      </tabular>
+    </table>
+    <exercise xml:id="cs-canteen-trace-practice">
+      <title>Your turn: predict the output</title>
+      <statement><p>Trace the algorithm for three burgers and two portions of chips. Record both subtotals before giving the total. What output would you expect for zero burgers and two portions of chips?</p></statement>
+      <answer><p>The first subtotals are €18 and €6, giving €24. The second order costs €6.</p></answer>
+      <solution><p>Multiply each quantity by its own price, then add. Adding the two quantities first would lose information because the items have different prices.</p></solution>
+    </exercise>
+  </section>
+  <section xml:id="cs-canteen-python">
+    <title>Read and modify the Python program</title>
+    <p>Read the program before running it. <c>input</c> reads text, <c>int</c> converts suitable text to a whole number, and <c>print</c> displays a result. An equals sign assigns a value to a variable. Python uses <c>*</c> for multiplication and indentation to group instructions.</p>
+    <program language="python" interactive="no">
+      <code>
+burgers = int(input("Number of burgers: "))
+chips = int(input("Portions of chips: "))
+
+if burgers &lt; 0 or chips &lt; 0:
+    print("Counts cannot be negative.")
+else:
+    burger_subtotal = 6 * burgers
+    chips_subtotal = 3 * chips
+    total = burger_subtotal + chips_subtotal
+    print("Total:", total, "euro")
+</code>
+    </program>
+    <p>This teaching version assumes that the user types a whole number at each prompt. Typing <c>two</c> or <c>1.5</c> causes a conversion error. Recognising that limitation is part of evaluating the program. The <xref ref="cs-input-validation" text="custom">input-validation lesson</xref> builds a version that handles unsuitable text and asks again.</p>
+    <exercise xml:id="cs-canteen-scaffold">
+      <title>Scaffolded modification: add a drink</title>
+      <statement><p>A drink costs €2. Extend the program. First add an input named <c>drinks</c>. Then update the negative-quantity check, calculate <c>drinks_subtotal</c>, and include it in <c>total</c>. Predict the total for two burgers, one portion of chips and three drinks before running it.</p></statement>
+      <hint><p>The new subtotal is <c>2 * drinks</c>. Every permitted item needs an input, a validity check and a contribution to the total.</p></hint>
+      <answer><p>The expected total is €21.</p></answer>
+      <solution><p>Add <c>drinks &lt; 0</c> to the condition using <c>or</c>. Calculate <c>drinks_subtotal = 2 * drinks</c> inside the calculation route and add it to the other subtotals. Test an order containing only drinks as well.</p></solution>
+    </exercise>
+  </section>
+  <section xml:id="cs-canteen-testing">
+    <title>Test cases and useful mistakes</title>
+    <p>A <term>test case</term> pairs an input with an expected result. Work out the expected result independently, then compare it with the program's actual result. One successful order is evidence about that order; it is not proof that every possible input works.</p>
+    <table xml:id="cs-canteen-test-table">
+      <title>Tests for the original two-item program</title>
+      <tabular>
+        <row header="yes"><cell>Burgers</cell><cell>Chips</cell><cell>Expected output</cell><cell>Purpose</cell></row>
+        <row><cell>2</cell><cell>1</cell><cell>€15</cell><cell>Typical order</cell></row>
+        <row><cell>0</cell><cell>0</cell><cell>€0</cell><cell>Minimum valid quantities</cell></row>
+        <row><cell>0</cell><cell>4</cell><cell>€12</cell><cell>One item absent</cell></row>
+        <row><cell>−1</cell><cell>2</cell><cell>Negative-count message</cell><cell>Invalid quantity</cell></row>
+      </tabular>
+    </table>
+    <p>A <term>boundary test</term> checks a value at or near a limit. Zero is the lower permitted quantity; minus one is just outside it. Both deserve attention.</p>
+    <exercise xml:id="cs-canteen-debug">
+      <title>Find a bug</title>
+      <statement><p>A programmer writes <c>total = 6 * (burgers + chips)</c>. Choose a test that reveals the mistake. Explain the cause and correct the expression.</p></statement>
+      <answer><p>Zero burgers and one portion of chips should cost €3, but the faulty expression gives €6. Use <c>6 * burgers + 3 * chips</c>.</p></answer>
+      <solution><p>The faulty version charges the burger price for both items. A test with chips is needed: an order containing only burgers would hide this bug.</p></solution>
+    </exercise>
+  </section>
+  <section xml:id="cs-canteen-independent">
+    <title>Independent task: design, test and explain</title>
+    <exercise xml:id="cs-canteen-independent-task">
+      <title>A different menu</title>
+      <statement>
+        <p>A café sells paninis for €5 and salads for €4. Create a program to calculate an order. Provide your input<ndash/>process<ndash/>output plan, pseudocode, working code and four tests, including a boundary test and an invalid quantity. Explain one limitation and one improvement.</p>
+        <p>Work independently first. Then exchange test cases with a partner. Explain any disagreement using the requirement and a trace.</p>
+      </statement>
+      <answer><p>The price rule is <c>5 * paninis + 4 * salads</c>. Two paninis and three salads cost €22; an empty order costs €0. Negative quantities should produce a clear message.</p></answer>
+      <solution><p>Check that every variable has a clear meaning, quantities are validated consistently, and expected results are calculated before running the code. A good explanation connects each test to a possible failure. Suitable improvements include clearer prompts, handling unsuitable text, or storing prices as named values so updates are easier.</p></solution>
+    </exercise>
+    <p>Return to the original purpose. Does a correct total necessarily shorten the queue? That is a further question requiring evidence. You could compare task completion times and errors on a set of fictional orders. Evaluate accuracy and ease of use together, then use what you learn to improve the next version.</p>
+  </section>
+</chapter>

@@ -1,0 +1,3 @@
+# This release is the locally verified PreTeXt build environment.
+pretext==2.57.0
+reportlab>=4.0,<5

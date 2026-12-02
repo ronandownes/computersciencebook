@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-modular-programming">
+  <title>Build larger programs from small parts</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Choose data types that match a problem.</p></li><li><p>Find common patterns and give repeated work a name.</p></li><li><p>Use a module and trace a recursive function.</p></li></ul></objectives>
+  <introduction><p>Our canteen program now needs to handle many products. Copying one block for every product would make changes difficult. Purposeful learning asks how to organise the work so each part has a clear job. This chapter develops <xref ref="lo-cs-current-2-1" text="custom">2.1</xref><ndash/><xref ref="lo-cs-current-2-3" text="custom">2.3</xref>, <xref ref="lo-cs-current-2-9" text="custom">2.9</xref> and <xref ref="lo-cs-current-2-16" text="custom">2.16</xref>.</p></introduction>
+  <section xml:id="cs-data-types"><title>Choose a representation</title>
+    <p>A data type describes the kind of value. It affects the operations that make sense. A product name and a quantity need different representations.</p>
+    <table><title>Choose by meaning</title><tabular width="100%"><col width="22%"/><col width="33%"/><col width="39%"/><row header="yes"><cell>Type</cell><cell>Example</cell><cell>Use</cell></row><row><cell>Integer</cell><cell><c>3</c></cell><cell>A whole-number quantity</cell></row><row><cell>Float</cell><cell><c>2.5</c></cell><cell>A measured time in minutes</cell></row><row><cell>Boolean</cell><cell><c>True</c></cell><cell>Whether an item is available</cell></row><row><cell>String</cell><cell><c>"Soup"</c></cell><cell>A label or other text</cell></row><row><cell>List</cell><cell><c>[2, 3, 5]</c></cell><cell>An ordered, changeable collection</cell></row><row><cell>Tuple</cell><cell><c>(2, 3)</c></cell><cell>A fixed pair of values</cell></row><row><cell>Dictionary</cell><cell><c>{"soup": 450}</c></cell><cell>A mapping from a key to a value</cell></row></tabular></table>
+    <p>A string of digits is still text. <c>"3" + "4"</c> joins the strings to give <c>"34"</c>. <c>3 + 4</c> adds integers to give 7. Conversion must match the intended meaning.</p>
+    <example xml:id="cs-types-worked"><title>Worked example: store a menu</title><statement><p>Choose a representation for prices that can be looked up by product name.</p></statement><solution><p>Use a dictionary. Store money as integer cents:</p><program language="python" interactive="no"><code>
+prices = {"soup": 450, "sandwich": 600}
+print(prices["soup"])
+</code></program><p>The output is 450. A list could store prices, but a separate rule would be needed to connect each position to a product.</p></solution></example>
+    <exercise xml:id="cs-types-supported"><title>Choose and explain</title><statement><p>Choose a type for the number of books, a book title and whether a book is on loan. Then explain why a telephone number should usually be stored as text.</p></statement><solution><p>Use an integer, string and Boolean respectively. A telephone number is an identifier. Leading zeroes and a possible plus sign matter. We do not add telephone numbers as quantities.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-modules"><title>Find the common pattern</title>
+    <p>Every line of an order follows the same rule: price multiplied by quantity. Recognising that pattern lets us write one function. This is abstraction: the function needs a price and quantity, without knowing which food is being sold.</p>
+    <program language="python" interactive="no"><code>
+def line_total(price_cents, quantity):
+    if price_cents &lt; 0 or quantity &lt; 0:
+        raise ValueError("Values must be non-negative")
+    return price_cents * quantity
+</code></program>
+    <p>A <term>module</term> is a file of reusable Python code. Save the function in <c>pricing.py</c>. A second file in the same folder can use <c>from pricing import line_total</c>. It can then call <c>line_total(450, 2)</c> and receive 900.</p>
+    <p>A program can be viewed at several levels. The whole order system has input, pricing, storage and display parts. The pricing part contains smaller functions. Each level hides detail that is not needed at the level above it.</p>
+    <exercise xml:id="cs-modules-independent"><title>Design the parts</title><statement><p>A program reads temperatures, rejects invalid readings, finds the mean and saves a report. Give four functions clear names. State the input and output of each.</p></statement><solution><p>One design is <c>read_values</c>: file to raw values; <c>clean_values</c>: raw values to valid numbers and rejected rows; <c>mean_value</c>: valid numbers to mean; <c>save_report</c>: summary to saved report. Other designs are valid if their responsibilities and interfaces are clear.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-recursion"><title>A function can call itself</title>
+    <p><term>Recursion</term> solves a problem using a smaller version of the same problem. It needs a stopping rule, called the base case. Each call must move towards that case.</p>
+    <p>For a non-negative integer <m>n</m>, factorial is the product of integers from 1 to <m>n</m>, with <m>0!=1</m>. The relation <m>n!=n(n-1)!</m> gives a recursive rule.</p>
+    <program language="python" interactive="no"><code>
+def factorial(n):
+    if n &lt; 0:
+        raise ValueError("Use a non-negative integer")
+    if n == 0:
+        return 1
+    return n * factorial(n - 1)
+</code></program>
+    <example xml:id="cs-recursion-worked"><title>Worked example: trace factorial(3)</title><statement><p>Follow the calls and then the returned values.</p></statement><solution><p>The calls ask for <c>3 * factorial(2)</c>, then <c>2 * factorial(1)</c>, then <c>1 * factorial(0)</c>. The base case returns 1. Returning upwards gives 1, then 2, then 6.</p></solution></example>
+    <exercise xml:id="cs-recursion-independent"><title>Find the stopping rule</title><statement><p>Trace <c>factorial(4)</c>. Explain what would happen if the last line called <c>factorial(n)</c> instead. State one input assumption made by the function.</p></statement><solution><p>The result is 24. Calling with unchanged <c>n</c> does not move towards zero, so calls continue until the interpreter's recursion limit is reached. The function assumes an integer argument; a non-integer such as 0.5 does not follow the intended domain.</p></solution></exercise>
+    <p>An iterative factorial can use a running product in a loop. Both methods have a number of multiplication steps proportional to <m>n</m>. The recursive version also keeps a chain of active calls. Choose a method for clarity and the problem's structure, then test its limits.</p>
+  </section>
+</chapter>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<chapter xml:id="cs-agent-models">
+  <title>Agent-based models and emergent behaviour</title>
+  <objectives><title>Learning intentions</title><ul><li><p>Represent individual agents with simple rules.</p></li><li><p>Trace simultaneous updates without mixing old and new states.</p></li><li><p>Explain a pattern that emerges from local interactions.</p></li></ul></objectives>
+  <introduction><p>A line of traffic can stop even when each driver follows a simple rule. Purposeful learning asks how individual actions produce a group pattern. This chapter develops <xref ref="lo-cs-current-3-10" text="custom">3.10</xref>, alongside the model design and evaluation in <xref ref="cs-modelling" text="title"/>.</p></introduction>
+  <section xml:id="cs-traffic-rules"><title>Define the agents and their world</title>
+    <p>An agent is an individual entity in a model. Here each car is an agent. The world is a circular road divided into cells. A car occupies one cell. Each time step, it moves one cell if the cell ahead was empty at the start of the step.</p>
+    <figure><caption>All agents update from the old state</caption><image source="traffic-step.png" width="90%"><description><p>Before: cars fill cells 0 and 1. After: cells 0 and 2. The car at 0 stays because the next cell was occupied at the start.</p></description></image></figure><p>All cars decide using the same old state. This is a simultaneous update. The circular road means the last cell is followed by the first. The model omits acceleration, human variation, road junctions and many other features of real traffic.</p>
+    <example xml:id="cs-traffic-worked"><title>Worked example: one time step</title><statement><p>Use six cells numbered 0 to 5. Cars occupy cells 0 and 1. Find the new positions.</p></statement><solution><p>The car at 0 sees cell 1 occupied, so it stays. The car at 1 sees cell 2 empty, so it moves to 2. New positions are 0 and 2. The car at 0 does not use the new empty cell 1 during this same step.</p></solution></example>
+    <program language="python" interactive="no"><code>
+def traffic_step(positions, road_length):
+    occupied = set(positions)
+    updated = set()
+    for position in occupied:
+        ahead = (position + 1) % road_length
+        if ahead in occupied:
+            updated.add(position)
+        else:
+            updated.add(ahead)
+    return updated
+</code></program>
+    <p>The remainder operator <c>%</c> implements the circular road. With six cells, <c>(5 + 1) % 6</c> is 0. The input contract requires a positive road length and distinct integer positions from 0 to length minus one.</p>
+    <exercise xml:id="cs-traffic-supported"><title>Trace the next step</title><statement><p>Continue the worked example from positions 0 and 2. Then start again with cars at every cell.</p></statement><solution><p>From 0 and 2, both cells ahead are empty, so the cars move to 1 and 3. With every cell occupied, no car can move.</p></solution></exercise>
+  </section>
+  <section xml:id="cs-emergent-patterns"><title>Measure the group behaviour</title>
+    <p><term>Emergence</term> means a larger pattern arises from the agents' interactions. The code does not contain a command saying <q>create a traffic jam</q>. A stationary cluster can appear because each car is blocked by its neighbour.</p>
+    <p>Define density as occupied cells divided by total cells. Define movement for one step as the number of cars whose position changes. Compare these measures across several initial arrangements. Keep the road length and rule fixed when testing the effect of density.</p>
+    <exercise xml:id="cs-agents-independent"><title>Compare two scenarios</title><statement><p>Use six cells. Compare positions {0, 2, 4} with positions {0, 1, 2}. Calculate density and cars moving in the first step. Explain what the comparison shows.</p></statement><solution><p>Both densities are 3/6 = 0.5. In {0, 2, 4}, all three cars move. In {0, 1, 2}, only the car at 2 moves. Equal density does not guarantee equal movement in a particular step. Arrangement matters under these rules.</p></solution></exercise>
+    <p>Agent-based models can represent different individuals, local interactions and changing patterns. They can also require many assumptions and substantial computation. Results may depend strongly on initial positions, rule choices and update order.</p>
+    <exercise xml:id="cs-agents-evaluate"><title>Challenge the model</title><statement><p>A report says this six-cell model proves a city's traffic policy will work. Explain why the claim is too strong. Propose a more defensible use of the model.</p></statement><solution><p>The model omits roads, driver variation and real measurements. It can illustrate how local blocking affects movement, or help formulate a question for a richer model. Policy evaluation would need appropriate data, validation and careful comparison of alternatives.</p></solution></exercise>
+  </section>
+</chapter>
