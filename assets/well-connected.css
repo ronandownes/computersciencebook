@@ -85,3 +85,10 @@
 .wc-resource-links a { color: #155b7e; font-size: 1rem; font-weight: 600; text-decoration: underline; text-underline-offset: .15em; }
 .wc-resource-links a:focus-visible { outline: 3px solid #d18a08; outline-offset: 3px; }
 @media print { .wc-resource-links { display: none; } }
+
+/* Let the native Contents button open the sidebar on demand. */
+@media screen and (scripting: enabled) {
+  #ptx-sidebar:not(.visible) {
+    display: none;
+  }
+}
